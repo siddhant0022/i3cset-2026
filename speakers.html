@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Speakers | I3CSET-2026</title>
+  <link href="/dist/output.css" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-900 font-montserrat">
+
+   <!-- Top section -->
+    <div class="w-full bg-[#FFF1F1]">
+        <div class="flex flex-col md:flex-row items-center justify-between px-2 md:px-8 py-2 gap-2">
+            <img src="assets/gcet_logo.png" alt="" class="w-[180px] md:w-[277px] h-auto max-w-full">
+            <div class="text-lg md:text-2xl font-montserrat text-center font-bold mt-2 md:mt-0 px-2">
+                International Conference on Computing, Communication and Sustainable Energy Technologies (I3CSET-2026)
+            </div>
+            <img src="assets/routledge_logo.png" alt="" class="w-[140px] md:w-[240px] h-auto max-w-full mt-2 md:mt-0">
+        </div>
+    </div>
+  <!-- Navbar -->
+<nav class="sticky top-0 z-50 w-full bg-[#AD2621] font-montserrat text-white">
+  <div class="flex items-center justify-between px-2 md:px-8 h-[62px]">
+    <!-- Hamburger for mobile -->
+    <div class="md:hidden flex items-center">
+      <button id="menu-btn" class="focus:outline-none" aria-label="Open Menu">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <!-- Desktop menu -->
+    <div id="desktop-menu" class="hidden md:flex h-full w-full min-w-max">
+      <a href="index.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Home</a>
+      <a href="authors.html" class="flex-1 font-medium  text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">For Authors</a>
+      <a href="paper-sub-guidelines.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Paper Submission </a>
+      <a href="speakers.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Speakers</a>
+      <a href="registration.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Registration</a>
+      <a href="committee.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Committee</a>
+           <a href="prevconf.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Past Conference</a>
+           <a href="sponsorship.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Sponsor</a>
+            <a href="" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Track Schedule</a>
+        <a href="venue.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Venue</a>
+      
+        <a href="contact.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Contact Us</a>
+    </div>
+  </div>
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="md:hidden hidden flex-col bg-[#AD2621] w-full">
+    <a href="index.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Home</a>
+    <a href="authors.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">For Authors</a>
+    <a href="paper-sub-guidelines.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Paper Submission</a>
+    <a href="speakers.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Speakers</a>
+    <a href="registration.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Registration</a>
+    <a href="committee.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Committee</a>
+    <a href="prevconf.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Past Conference</a>
+    <a href="sponsorship.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Sponsor</a>
+     <a href="" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Track Schedule</a>
+    <a href="venue.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Venue</a>
+    <a href="contact.html" class="block w-full text-center py-3 hover:font-bold hover:bg-white hover:text-[#AD2621]">Contact Us</a>
+  </div>
+</nav>
+
+
+  <!-- Hero Section -->
+  <section class="relative bg-red-200 py-12 mb-8">
+    <div class="max-w-4xl mx-auto px-4 relative z-10">
+      <h1 class="text-3xl md:text-4xl font-bold text-red-900 mb-2">Dignitaries</h1>
+      <p class="text-lg text-red-700"> Meet the esteemed dignitaries of I3CSET-2026</p>
+    </div>
+  </section>
+  
+   <main class="max-w-6xl mx-auto px-4 py-12 flex flex-row gap-2 flex-wrap justify-center">
+       
+          <section class="flex flex-col md:flex-row items-start mb-16 justify-center">
+    <!-- Image & Info -->
+    <div class="flex-shrink-0 w-full md:w-1/2 flex flex-col items-center md:items-center">
+      <img src="./assets/speakers/MOHDRIHAN.jpeg" alt="" class="rounded-full w-56 h-56 object-cover border-4 border-blue-200 shadow-lg mb-4"/>
+      <div class="font-bold text-xl text-center ">CHIEF GUEST</div>
+      <div class="text-lg text-gray-800 text-center md:text-center px-4 font-bold">Dr. Mohammad Rihan</div>
+        <div class="text-sm text-gray-600 text-center md:text-center px-4">Professor, Department of Electrical Engineering, AMU
+        <br/>
+Director General of the National Institute of Solar Energy (NISE)
+under the Ministry of New and
+Renewable Energy, Government of India</div>
+    </div>
+    
+    </section>
+    
+  <!-- Speaker 1 -->
+  <section class="flex flex-col md:flex-row items-start mb-16">
+    <!-- Image & Info -->
+    <div class="flex-shrink-0 w-full md:w-1/2 flex flex-col items-center md:items-center">
+      <img src="./assets/chiefguest.jpg" alt="" class="rounded-full w-56 h-56 object-cover border-4 border-blue-200 shadow-lg mb-4"/>
+      <div class="font-bold text-xl text-center ">GUEST OF HONOUR</div>
+      <div class="text-lg text-gray-800 text-center md:text-center px-4 font-bold">Prof. Asheesh Kumar Singh</div>
+        <div class="text-sm text-gray-600 text-center md:text-center px-4">Department of Electrical Engineering
+Motilal Nehru National Institute of Technology, Prayagraj, U.P, India</div>
+    </div>
+    
+    </section>
+    
+     <!-- Speaker 1 -->
+  <section class="flex flex-col md:flex-row items-start gap-8 mb-16">
+    <!-- Image & Info -->
+    <div class=" flex-shrink-0 w-full   flex flex-col items-center md:items-center">
+      <img src="./assets/speakers/gaurav-kansal.jpg" alt="" class="rounded-full w-56 h-56 object-cover border-4 border-blue-200 shadow-lg mb-4"/>
+      <div class="font-bold text-xl text-center ">GUEST OF HONOUR</div>
+      <div class="text-lg text-gray-800 text-center md:text-center px-4 font-bold">Mr. Gaurav Kansal </div>
+        <div class="text-sm text-gray-600 text-center md:text-center px-4">Head of Train and Stations Operations, DB RRTS, UP
+   </div>
+    </div>
+    
+    </section>
+    
+   
+  </main>
+  
+  
+  <!-- Hero Section -->
+  <section class="relative bg-red-200 py-12 mb-8">
+    <div class="max-w-4xl mx-auto px-4 relative z-10">
+      <h1 class="text-3xl md:text-4xl font-bold text-red-900 mb-2">Speakers</h1>
+      <p class="text-lg text-red-700"> Meet the esteemed speakers of I3CSET-2026</p>
+    </div>
+  </section>
+
+   <main class="max-w-6xl mx-auto px-4 py-12">
+  <!-- Speaker 1 -->
+  <section class="flex flex-col md:flex-row items-start gap-8 mb-16">
+    <!-- Image & Info -->
+    <div class="flex-shrink-0 w-full md:w-1/3 flex flex-col items-center md:items-start">
+      <img src="./assets/speakers/satishkabade.webp" alt="" class="rounded-full w-56 h-56 object-cover border-4 border-blue-200 shadow-lg mb-4"/>
+      <div class="font-bold text-lg text-center md:text-left">MR. SATISH KABADE</div>
+      <div class="text-sm text-gray-600 text-center  px-4">Affiliation: IEEE Senior Member</div>
+    </div>
+
+    <!-- Paragraph -->
+    <div class="w-full md:w-2/3 flex items-center">
+      <p class="text-justify font-normal">
+        
+      <br/>
+      <br/>
+      <br/>
+      <br/>
+    
+	
+Satish Kabade is a pioneering leader in pension technology, known for transforming outdated pension infrastructures into agile, AI-driven systems. His work integrates artificial intelligence, machine learning, and cloud-native architectures to enhance efficiency, security, and transparency across the retirement sector. He has achieved measurable improvements, such as a 63% reduction in infrastructure costs and significant gains in fraud detection accuracy. His ethical approach to innovation—embedding explainability, privacy, and compliance—demonstrates a deep understanding of both technology and regulatory demands. Through research, mentorship, and impactful implementations, he has set new benchmarks for operational excellence and responsible technological advancement in the financial services industry.
+      </p>
+    </div>
+  </section>
+   <!-- Speaker 2 -->
+    
+  <section class="flex flex-col md:flex-row items-start gap-8 mb-16">
+    <!-- Image & Info -->
+    <div class="flex-shrink-0 w-full md:w-1/3 flex flex-col items-center md:items-start">
+      <img src="./assets/speakers/kelvin anoh.jpeg" alt="" class="rounded-full w-56 h-56 object-cover border-4 border-blue-200 shadow-lg mb-4"/>
+      <div class="font-bold text-lg text-center md:text-left">DR. KELVIN ANOH</div>
+      <div class="text-sm text-gray-600 text-center md:text-left ">Affiliation: University of Chichester, Bognor Regis Campus, United Kingdom</div>
+  </div>
+    <!-- Paragraph -->
+    <div class="w-full md:w-2/3 flex items-center">
+      <p class="text-justify font-normal">
+        
+      <br/>
+      <br/>
+      <br/>
+    
+    
+Dr Kelvin Anoh is a Senior Lecturer in Electrical and Electronic Engineering and Computing at the University of Chichester, Bognor Regis Campus, United Kingdom. He is the Programme Leader of the Electrical and Electronic Engineering programme. Dr Anoh is also the Research Centre Head of the Centre for Future Technologies. His research and teaching activities include Smart Infrastructure, Smart Energy Cities, Renewable Energy & Sustainability, Engineering System Modelling and Simulation, Optimisation, Machine Learning and Artificial Intelligence, and Business Models.
+      </p>
+    </div>
+  </section>
+   <!-- Speaker 3 -->
+    
+  <section class="flex flex-col md:flex-row items-start gap-8 mb-16">
+    <!-- Image & Info -->
+    <div class="flex-shrink-0 w-full md:w-1/3 flex flex-col items-center md:items-start">
+      <img src="./assets/speakers/rakeshcharla.png" alt="" class="rounded-full w-56 h-56 object-cover border-4 border-blue-200 shadow-lg mb-4"/>
+      <div class="font-bold text-lg text-center md:text-left">MR. RAKESH CHARLA</div>
+      <div class="text-sm text-gray-600 text-center md:text-left ">Affiliation: Senior Software Engineer - Excellence in technology and specialize in product analytics,
+Cloud Platform &amp; Solutions | Security | Data &amp; AI &amp; ML
+</div>
+    </div>
+
+    <!-- Paragraph -->
+    <div class="w-full md:w-2/3 flex items-center">
+      <p class="text-justify font-normal">
+        
+      <br/>
+      <br/>
+      <br/>
+      <br/>
+    
+Rakesh Charla is a Senior Software Engineer within Microsoft Security, designs and delivers scalable, AI-driven security solutions that unify detection, investigation, and response across Microsoft 365 and Azure ecosystems. Enhanced Microsoft’s extended detection and response capabilities through deep integration of telemetry from Microsoft Defender for Servers. Endpoint and Entra ID protection. Contributed to advanced threat correlation across hybrid environments, building analytics rules and connectors, and supports posture management within Microsoft Security. Plays key role in driving Microsoft’s Zero Trust strategy by enabling faster detection, reduced alert fatigue, and stronger threat response across enterprise systems.
+      </p>
+    </div>
+  </section>
+   <!-- Speaker 4 -->
+    
+  <section class="flex flex-col md:flex-row items-start gap-8 mb-16">
+    <!-- Image & Info -->
+    <div class="flex-shrink-0 w-full md:w-1/3 flex flex-col items-center md:items-start">
+      <img src="./assets/speakers/sathishkrishna.jpg" alt="" class="rounded-full w-56 h-56 object-cover border-4 border-blue-200 shadow-lg mb-4"/>
+      <div class="font-bold text-lg text-center md:text-left">Mr. SATHISH KRISHNA ANUMULA</div>
+      <div class="text-sm text-gray-600 text-center md:text-left ">Affiliation: Business & Enterprise Architect for Digital Transformations | SCRS - Dis.Fellow | Fellow IETE | Fellow Raptor |Sr. IEEE Member</div>
+    </div>
+
+    <!-- Paragraph -->
+    <div class="w-full md:w-2/3 flex items-center">
+      <p class="text-justify font-normal">
+        
+      <br/>
+      <br/>
+      <br/>
+      <br/>
+    
+Sathish Krishna Anumula is a seasoned Digital Transformation Architect and Technology Strategist with 22+ years of experience advancing Closed Loop Manufacturing, including PLM, supply chain, and smart factory solutions. He has worked across automotive, medical devices, semiconductors, and hi-tech electronics, combining strong technical depth with business-driven strategy.
+
+He has contributed to major global initiatives at Siemens, Microsoft, and IBM, leading the architecture, design, and deployment of complex enterprise systems, and promoting sustainable and efficient manufacturing practices. His expertise spans enterprise architecture, hybrid cloud, IIoT, and AI/ML for industrial applications, along with emerging fields such as quantum and neuromorphic computing.
+
+Sathish is also a published author of textbooks and research papers, an active reviewer for reputed journals, and a frequent keynote speaker recognized for his thought leadership in digital manufacturing innovation.
+
+      </p>
+    </div>
+  </section>
+   <!-- Speaker 5 -->
+    
+    
+     <section class="flex flex-col md:flex-row items-start gap-8 mb-16">
+    <!-- Image & Info -->
+    <div class="flex-shrink-0 w-full md:w-1/3 flex flex-col items-center md:items-start">
+      <img src="./assets/mrajitkumarsaahu.jpg" alt="" class="rounded-full w-56 h-56 object-cover border-4 border-blue-200 shadow-lg mb-4"/>
+      <div class="font-bold text-lg text-center md:text-left">Mr. AJIT KUMAR SAHU</div>
+      <div class="text-sm text-gray-600 text-center md:text-left ">Affiliation: Engineering Director | Current Location: Santa Clara, California, United States</div>
+    </div>
+
+    <!-- Paragraph -->
+    <div class="w-full md:w-2/3 flex items-center">
+      <p class="text-justify font-normal">
+        
+      <br/>
+      <br/>
+      <br/>
+      <br/>
+    
+Ajit Sahu is a senior Engineering Leader and AI Innovator with 16+ years of experience building high-performance engineering teams and delivering secure, scalable platforms. As Director of Engineering at Data Safeguard Inc., he leads strategy for ID-PRIVACY®, the leading enterprise privacy platform powered by Responsible & Ethical AI.
+
+Previously, Ajit held key roles at Walmart Global Tech, Citi, Apple, and Wipro, driving digital transformation and AI adoption at global scale. An IEEE Senior Member and Forbes Tech Council contributor, he focuses on Generative AI, Agentic Systems, and Privacy Engineering — shaping how enterprises build trust in the age of AI.
+      </p>
+    </div>
+  </section>
+
+   <!-- Speaker 6 -->
+    
+
+   <!-- Speaker 7 -->
+    
+  <section class="flex flex-col md:flex-row items-start gap-8 mb-16">
+    <!-- Image & Info -->
+    <div class="flex-shrink-0 w-full md:w-1/3 flex flex-col items-center md:items-start">
+      <img src="./assets/speakers/omprakash.jpg" alt="" class="rounded-full w-56 h-56 object-cover border-4 border-blue-200 shadow-lg mb-4"/>
+      <div class="font-bold text-lg text-center md:text-left">DR. OMPRAKASH KAIWARTYA</div>
+      <div class="text-sm text-gray-600 text-center md:text-left ">Affiliation: Associate Professor (Networks & Cybersecurity for CAV)</div>
+    </div>
+
+    <!-- Paragraph -->
+    <div class="w-full md:w-2/3 flex items-center">
+      <p class="text-justify font-normal">
+        
+      <br/>
+      <br/>
+      <br/>
+      <br/>
+    
+     
+Dr. Omprakash Kaiwartya is an Associate Professor (Networks & Cybersecurity for CAV) and PhD (PGR) Research Coordinator at the Department of Computer Science. He is also the Research  Talk/Seminar Co-ordinator of the department.  He was also the Course Leader for MSc Engineering Electronics and Cybernetics & Communication (2018-2024).  He teaches Embedded Systems and Group Design Projects modules in MSc and Internet/Systems Technology, and Networks and Security modules in BSc.
+      </p>
+    </div>
+  </section>
+
+   <!-- Speaker 9 -->
+    
+
+   <!-- Speaker 10 -->
+    
+  <section class="flex flex-col md:flex-row items-start gap-8 mb-16">
+    <!-- Image & Info -->
+    <div class="flex-shrink-0 w-full md:w-1/3 flex flex-col items-center md:items-start">
+      <img src="./assets/speaker-10.jpg" alt="" class="rounded-full w-56 h-56 object-cover border-4 border-blue-200 shadow-lg mb-4"/>
+      <div class="font-bold text-lg text-center md:text-left">Dr. RAHUL KUMAR</div>
+      <div class="text-sm text-gray-600 text-center md:text-left ">Affiliation: Senior Lecturer in Electrical and Electronic Engineering</div>
+    </div>
+
+    <!-- Paragraph -->
+    <div class="w-full md:w-2/3 flex items-center">
+      <p class="text-justify font-normal">
+        
+      <br/>
+      <br/>
+      <br/>
+      <br/>
+    
+      Dr. Rahul Kumar is a Senior Lecturer in Electrical & Electronic Engineering at the University of Chichester, UK . He holds a PhD in Optics from Northumbria University and specializes in sensor technology—particularly optical fibre sensors for environmental monitoring—while also exploring AI applications in engineering education.
+      </p>
+    </div>
+  </section>
+
+   <!-- Speaker 11 -->
+    
+  <section class="flex flex-col md:flex-row items-start gap-8 mb-16">
+    <!-- Image & Info -->
+    <div class="flex-shrink-0 w-full md:w-1/3 flex flex-col items-center md:items-start">
+      <img src="./assets/speakers/kashif nisar.jpeg" alt="Dr. Kashif Nisar" class="rounded-full w-56 h-56 object-cover border-4 border-blue-200 shadow-lg mb-4"/>
+      <div class="font-bold text-lg text-center md:text-left">Dr. KASHIF NISAR</div>
+      <div class="text-sm text-gray-600 text-center md:text-left ">Affiliation: The University of Notre Dame Australia, Sydney Campus</div>
+    </div>
+
+    <!-- Paragraph -->
+    <div class="w-full md:w-2/3 flex items-center">
+      <p class="text-justify font-normal">
+        
+      <br/>
+      <br/>
+      <br/>
+      <br/>
+    Dr Kashif Nisar, PhD, SMIEEE, is Lecturer in Computer Science and National Course Coordinator (Sydney & Fremantle Campuses) at the School of Arts & Sciences, The University of Notre Dame Australia (Sydney campus). He is a Senior Member of the Institute of Electrical and Electronics Engineers (IEEE) and active member of the Australian Computer Society (ACS), Association for Computing Machinery (ACM) and Internet Society (ISOC-USA). His teaching spans computer science fundamentals, cybersecurity and artificial intelligence modules, and his administrative duties include coordinating national-level course delivery across campuses.
+     </p>
+    </div>
+  </section>
+  
+
+
+
+
+    
+    </main>
+
+  
+  <!-- Footer -->
+   <div class="w-full h-auto px-1 bg-[#AD2621] font-montserrat text-white pt-8 pb-12">
+    <div class="flex flex-col md:flex-row justify-between px-4 md:px-[24px] gap-8 md:gap-[40px]">
+      <!-- 1. Logo and Contact -->
+      <div class="flex flex-col w-full md:w-2/4">
+        <div class="flex flex-col sm:flex-row items-center sm:items-start">
+          <img src="assets/gcet_footer.png" alt="" class="w-[140px] md:w-[310px] h-auto mt-4 md:mt-[60px] ml-0 md:ml-[24px] max-w-full">
+          
+        </div>
+        <div class="text-white mt-6 md:mt-[27px] ml-0 md:ml-[32px] font-bold text-base md:text-[24px] leading-[27px]">
+          I3CSET-2026<br>
+          GALGOTIAS COLLEGE OF <br>ENGINEERING AND TECHNOLOGY
+        </div>
+        <div class="mt-6 md:mt-[40px] ml-0 md:ml-[32px]">
+          <div class="text-base md:text-[24px] font-bold mb-2">CONTACT US</div>
+          <div class="text-sm md:text-[20px] leading-[27px]">
+          CONFERENCE CHAIR (I3CSET-2026),
+           <br/>
+           DEPARTMENT OF ELECTRONICS AND COMMUNICATION (ECE),
+
+            <br>
+            Galgotias College of Engineering and Technology,
+            Knowledge Park II, Greater-Noida, UP 201310, India
+          </div>
+          <div class="flex flex-col md:flex-row mt-6 md:mt-[40px] gap-2">
+            <div class="font-bold text-base md:text-[24px]">
+              EMAIL <span class="text-sm md:text-[20px] font-medium ml-2 md:ml-6">: i3cset2025@galgotiacollege.edu
+</span>
+            </div>
+          </div>
+          <div class="flex flex-col md:flex-row gap-2 py-y md:py-4">
+            <div class="font-bold text-base md:text-[24px]">
+              PHONE <span class="text-sm md:text-[20px] font-medium ml-2">9412414856, 9953235546, 9871224481, 9811143811
+    </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 2. Quick Links -->
+      <div class="w-full md:w-1/3 px-0 md:px-4 pt-8 md:pt-36">
+        <div class="text-xl md:text-[30px] font-bold mb-4 mt-6 md:mt-12">QUICK LINKS</div>
+        <div class="grid grid-cols-2 gap-x-3 text-base md:text-[20px] leading-[35px] font-medium">
+          <ul class="space-y-1 mt-5">
+            <li><a href="index.html" class="hover:underline">Home</a></li>
+            <li><a href="authors.html" class="hover:underline">For Authors</a></li>
+           
+            <li><a href="committee.html" class="hover:underline">Committee</a></li>
+             <li><a href="speakers.html" class="hover:underline">Speakers</a></li>
+            <li><a href="paper-sub-guidelines.html" class="hover:underline">Paper Submission </a></li>
+           
+          </ul>
+          <ul class="space-y-1 mt-5">
+                <li><a href="registration.html" class="hover:underline">Registration</a></li>
+             <li><a href="prevconf.html" class="hover:underline">Past Conference</a></li>
+               <li><a href="https://docs.google.com/spreadsheets/d/189VMSkaFoPcZd-fj2uSBocOGQPyreAnV3f_6PiUa7Jw/edit?usp=sharing" class="hover:underline">Track Schedule</a></li>
+              <li><a href="venue.html" class="hover:underline">Venue</a></li>
+            <li><a href="contact.html" class="hover:underline">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="mt-6 md:mt-9 flex space-x-4">
+          <a href="#"><img src="assets/fb_footer.png" alt="Facebook" class="w-[28px] md:w-[38px] h-[28px] md:h-[40px]"></a>
+          <a href="#"><img src="assets/twitter_footer.png" alt="Twitter" class="w-[26px] md:w-[36px] h-[26px] md:h-[36px]"></a>
+          <a href="#"><img src="assets/linkedin_footer.png" alt="LinkedIn" class="w-[26px] md:w-[36px] h-[26px] md:h-[37px]"></a>
+        </div>
+      </div>
+      <!-- 3. Map -->
+      <div class="w-full md:w-1/3 px-0 md:px-4 pt-8 md:pt-16">
+        <div class="text-lg md:text-[28px] font-bold mb-3">CONFERENCE VENUE</div>
+        <div class="w-full h-[180px] md:h-[385px]">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.7439881865093!2d77.49522507574191!3d28.45713287576099!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce565f0000001%3A0x548952c90b21eae1!2sGCET!5e0!3m2!1sen!2sin!4v1749258619239!5m2!1sen!2sin"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            class="rounded-lg shadow-md">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <!-- Copyright -->
+    <div class="w-full h-auto py-4 bg-[#FFF1F1] font-montserrat text-base md:text-[22px] font-medium flex items-center justify-center">
+        <span class="text-[#AD2621] text-center">© I3CSET-2026  • Galgotias College of Engineering and Technology • All rights reserved</span>
+    </div>
+
+    <!-- Add this script just before </body> -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
+
+
+</body>
+</html>

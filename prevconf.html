@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Past Conference | I3CSET-2026</title>
+    <link href="/dist/output.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Simple fade-in animation */
+      .animate-fadeIn { animation: fadeIn 1s ease; }
+      @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+      /* Carousel styles */
+      .carousel-slide { transition: opacity 1s; opacity: 0; position: absolute; width: 100%; height: 100%; }
+      .carousel-slide.active { opacity: 1; position: relative; z-index: 10; }
+    </style>
+</head>
+<body class="font-montserrat bg-[#FFF1F1]">
+
+    <!-- Top section -->
+    <div class="w-full bg-[#FFF1F1]">
+        <div class="flex flex-col md:flex-row items-center justify-between px-2 md:px-8 py-2 gap-2">
+            <img src="assets/gcet_logo.png" alt="" class="w-[180px] md:w-[277px] h-auto max-w-full">
+            <div class="text-lg md:text-2xl font-montserrat text-center font-bold mt-2 md:mt-0 px-2">
+                International Conference on Computing, Communication and Sustainable Energy Technologies (I3CSET-2026)
+            </div>
+            <img src="assets/routledge_logo.png" alt="" class="w-[140px] md:w-[240px] h-auto max-w-full mt-2 md:mt-0">
+        </div>
+    </div>
+
+  <!-- Navbar -->
+<nav class="sticky top-0 z-50 w-full bg-[#AD2621] font-montserrat text-white">
+  <div class="flex items-center justify-between px-2 md:px-8 h-[62px]">
+    <!-- Hamburger for mobile -->
+    <div class="md:hidden flex items-center">
+      <button id="menu-btn" class="focus:outline-none" aria-label="Open Menu">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <!-- Desktop menu -->
+    <div id="desktop-menu" class="hidden md:flex h-full w-full min-w-max">
+      <a href="index.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Home</a>
+      <a href="authors.html" class="flex-1 font-medium  text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">For Authors</a>
+      <a href="paper-sub-guidelines.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Paper Submission </a>
+      <a href="speakers.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Speakers</a>
+      <a href="registration.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Registration</a>
+      <a href="committee.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Committee</a>
+           <a href="prevconf.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Past Conference</a>
+           <a href="sponsorship.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Sponsor</a>
+            <a href="" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Track Schedule</a>
+        <a href="venue.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Venue</a>
+      
+        <a href="contact.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Contact Us</a>
+    </div>
+  </div>
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="md:hidden hidden flex-col bg-[#AD2621] w-full">
+    <a href="index.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Home</a>
+    <a href="authors.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">For Authors</a>
+    <a href="paper-sub-guidelines.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Paper Submission</a>
+    <a href="speakers.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Speakers</a>
+    <a href="registration.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Registration</a>
+    <a href="committee.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Committee</a>
+    <a href="prevconf.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Past Conference</a>
+    <a href="sponsorship.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Sponsor</a>
+     <a href="" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Track Schedule</a>
+    <a href="venue.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Venue</a>
+    <a href="contact.html" class="block w-full text-center py-3 hover:font-bold hover:bg-white hover:text-[#AD2621]">Contact Us</a>
+  </div>
+</nav>
+
+    <main>
+      <!-- HERO BANNER -->
+      <section class="relative h-[320px] md:h-[420px] flex items-center justify-center mb-8">
+        <img src="assets/previmg/previmg1.jpeg" alt="Conference Banner" class="absolute inset-0 w-full h-full object-cover brightness-75">
+        <div class="relative z-10 text-center">
+          <h1 class="text-4xl md:text-5xl font-extrabold text-white drop-shadow-lg mb-4 animate-fadeIn">PREVIOUS CONFERENCE (IEEE No 61722)</h1>
+          <p class="text-lg md:text-2xl text-white font-medium drop-shadow-md animate-fadeIn delay-200">A look back at our successful past editions</p>
+        </div>
+        <div class="absolute inset-0 bg-gradient-to-b from-black/60 to-transparent"></div>
+      </section>
+
+      <!-- CAROUSEL -->
+      <div class="relative w-full max-w-5xl mx-auto h-[340px] md:h-[480px] overflow-hidden rounded-2xl shadow-2xl mb-12 group">
+        <div class="carousel-slide active">
+          <img src="assets/previmg/previmg1.jpeg" alt="Conference 1" class="w-full h-full object-cover">
+        </div>
+        <div class="carousel-slide">
+          <img src="assets/previmg/previmg2.jpeg" alt="Conference 2" class="w-full h-full object-cover">
+        </div>
+        <div class="carousel-slide">
+          <img src="assets/previmg/previmg3.jpeg" alt="Conference 3" class="w-full h-full object-cover">
+        </div>
+        <div class="carousel-slide">
+          <img src="assets/previmg/previmg4.jpeg" alt="Conference 4" class="w-full h-full object-cover">
+        </div>
+         <div class="carousel-slide">
+          <img src="assets/previmg/previmg5.jpeg" alt="Conference 5" class="w-full h-full object-cover">
+        </div>
+         <div class="carousel-slide">
+          <img src="assets/previmg/previmg6.jpeg" alt="Conference 6" class="w-full h-full object-cover">
+        </div>
+         <div class="carousel-slide">
+          <img src="assets/previmg/previmg7.jpeg" alt="Conference 7" class="w-full h-full object-cover">
+        </div>
+         <div class="carousel-slide">
+          <img src="assets/previmg/previmg8.jpeg" alt="Conference 8" class="w-full h-full object-cover">
+        </div>
+         <div class="carousel-slide">
+          <img src="assets/previmg/previmg9.jpeg" alt="Conference 9" class="w-full h-full object-cover">
+        </div>
+         <div class="carousel-slide">
+          <img src="assets/previmg/previmg10.jpeg" alt="Conference 10" class="w-full h-full object-cover">
+        </div>
+         <div class="carousel-slide">
+          <img src="assets/previmg/previmg11.jpeg" alt="Conference 11" class="w-full h-full object-cover">
+        </div>
+        <!-- Carousel Controls -->
+        <button id="prevBtn" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-red-200 text-red-700 rounded-full p-2 shadow-lg z-20 opacity-0 group-hover:opacity-100 transition">‹</button>
+        <button id="nextBtn" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/70 hover:bg-red-200 text-red-700 rounded-full p-2 shadow-lg z-20 opacity-0 group-hover:opacity-100 transition">›</button>
+        <!-- Dots -->
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-20">
+          <span class="carousel-dot w-3 h-3 rounded-full bg-red-400 opacity-70 cursor-pointer"></span>
+          <span class="carousel-dot w-3 h-3 rounded-full bg-red-400 opacity-70 cursor-pointer"></span>
+          <span class="carousel-dot w-3 h-3 rounded-full bg-red-400 opacity-70 cursor-pointer"></span>
+          <span class="carousel-dot w-3 h-3 rounded-full bg-red-400 opacity-70 cursor-pointer"></span>
+        </div>
+      </div>
+
+      <!-- Main Content Container -->
+      <div class="w-full px-4 sm:px-6 md:px-10 lg:px-20 pt-7 pb-3">
+
+        <!-- Past Edition Heading -->
+        <div class="flex items-center gap-3 mt-8 mb-8">
+          <svg class="w-8 h-8 text-red-700" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 4v16m8-8H4"/></svg>
+          <span class="text-red-800 font-extrabold text-2xl md:text-3xl bg-gradient-to-r from-red-200 via-white to-red-100 px-4 py-2 rounded-lg shadow">IEEE 2024  Past Edition - Galgotias College of Engineering and Technology (GCET), Greater Noida, India</span>
+        </div>
+        
+           <div class="px-3 sm:px-5 py-4 mb-8 sm:py-6 text-sm sm:text-[16px] md:text-[20px] w-xl sm:w-2xl rounded-[10px] border-2 font-semibold bg-[#AD2621] text-white hover:bg-white hover-[#AD2621]   hover:text-[#AD2621] hover:cursor-pointer hover:font-extrabold transition-all duration-300 z-0 text-center flex items-center justify-center mt-6"> <a href= "https://www.taylorfrancis.com/books/edit/10.1201/9781003593034/recent-trends-intelligent-computing-communication-pushpa-choudhary-sambit-satpathy-arvind-dagur-dhirendra-kumar-shukla"class="hover:underline">View </a>
+        </div>
+
+        <!-- Conference Title -->
+        <div class="w-full bg-[#f8c9cb] py-2 px-4 mb-0 rounded-lg shadow">
+          <span class="text-[#8b2e35] font-bold text-xl md:text-2xl text-left block">
+            International Conference on Communication, Computing, and Energy Efficiency Technologies (I3CEET), 2024
+          </span>
+        </div>
+
+        <!-- Paragraph -->
+        <div class="mt-8 mb-8 text-gray-800 text-lg md:text-xl leading-relaxed text-justify animate-fadeIn">
+          The International Conference on Innovations in Computing, Communication, Electrical, and Electronic Technology (I3CEET) 2024, held from September 20-21, 2024, at <span class="font-bold">Galgotias College of Engineering & Technology</span> in Greater Noida, Uttar Pradesh, was a resounding success! The event, conducted in a hybrid mode, brought together a global community of researchers, academics, and industry professionals. The conference provided a dynamic platform for sharing cutting-edge research, fostering collaborations, and advancing knowledge across multiple disciplines.
+        </div>
+
+        <!-- Paper Statistics -->
+        <div class="mt-6 text-red-800 font-bold text-lg md:text-2xl">
+          Paper Statistics – I3CEET 2024
+        </div>
+        <div class="mt-3 ml-4 text-red-800 text-large sm:text-2xl md:text-xl font-medium">
+          <ol class="list-decimal ml-5">
+            <li>Total Submissions: 1199 (including international papers)</li>
+            <li>Accepted Papers: 348</li>
+            <li>Registered Papers: 1199</li>
+            <li>Presented Papers: 329</li>
+          </ol>
+        </div>
+        <div class="mt-4 mb-4 flex justify-center">
+          <img src="assets/chart.png" alt="Paper Statistics" class="w-full max-w-2xl shadow-md object-contain rounded-lg">
+        </div>
+
+        <!-- Chief Guests Section -->
+        <div class="w-full bg-[#f8c9cb] py-2 px-4 mb-0 mt-16 rounded-lg shadow">
+          <span class="text-[#8b2e35] font-bold text-2xl md:text-3xl text-left block">Chief Guests:</span>
+        </div>
+      <!-- Chief Guests Table -->
+<div class="w-full overflow-x-auto mt-16">
+  <table class="min-w-full border border-gray-300 text-lg md:text-xl  bg-white">
+    <thead>
+      <tr>
+        <th class="border border-gray-300 px-2 py-1">Sr. No.</th>
+        <th class="border border-gray-300 px-2 py-1">Name</th>
+        <th class="border border-gray-300 px-2 py-1">Role</th>
+        <th class="border border-gray-300 px-2 py-1">Post / Affiliation</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="border px-2 py-1">1</td>
+        <td class="border px-2 py-1">Dr.S.N.Singh</td>
+        <td class="border px-2 py-1">Chief Guest</td>
+        <td class="border px-2 py-1">Director,ABV-IIIT Gwalior,MP</td>
+      </tr>
+      <tr>
+        <td class="border px-2 py-1">2</td>
+        <td class="border px-2 py-1">Prof. Ashutosh Kr. Singh</td>
+        <td class="border px-2 py-1">Guest of Honour</td>
+        <td class="border px-2 py-1">Professor,Dept. of Electrical Engineering,Motilal Nehru Institute of Technology,Allahabad  </td>
+      </tr>
+      <tr>
+        <td class="border px-2 py-1">3</td>
+        <td class="border px-2 py-1">Prof. Satish Kr. Singh</td>
+        <td class="border px-2 py-1">Guest Of Honour</td>
+        <td class="border px-2 py-1">Associate Professor,Indian Institute of Information Technology,Allahabad</td>
+      </tr>
+      <tr>
+        <td class="border px-2 py-1">4</td>
+        <td class="border px-2 py-1">Dr.Prabhakar Tiwari</td>
+        <td class="border px-2 py-1">Observer</td>
+        <td class="border px-2 py-1">Jhalwa,DevPrayagraj(UP),India</td>
+      </tr>
+      <tr>
+        <td class="border px-2 py-1">5</td>
+        <td class="border px-2 py-1">Dr.Avadhesh Kumar</td>
+        <td class="border px-2 py-1">Observer</td>
+        <td class="border px-2 py-1">Associate Professor,Dept. of Electrical Engineering,MMMUT Gorakhpur,UP,India</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
+        <!-- Keynote Speakers Section -->
+        <div class="w-full bg-[#f8c9cb] py-2 px-4 mb-0 mt-16 rounded-lg shadow">
+          <span class="text-[#8b2e35] font-bold text-xl md:text-3xl text-left block">Keynote Speakers:</span>
+        </div>
+    <!-- Keynote Speakers Table -->
+<div class="w-full overflow-x-auto mt-16">
+  <table class="min-w-full border border-gray-300 text-lg md:text-xl bg-white">
+    <thead>
+      <tr>
+        <th class="border border-gray-300 px-2 py-1">Sr. No.</th>
+        <th class="border border-gray-300 px-2 py-1">Name</th>
+        <th class="border border-gray-300 px-2 py-1">(Role Chief Guest/Guest of Honour/Kay Note Speaker)</th>
+        <th class="border border-gray-300 px-2 py-1">Post / Affiliation</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td class="border px-2 py-1">1</td><td class="border px-2 py-1">Dr. Chandresh Singh
+</td><td class="border px-2 py-1">Keynote Speaker
+        (International)</td><td class="border px-2 py-1">Professor, Dept. of Electrical and Electronics Engineering Science, Faculty of Engineering & Built Environment, Auckland University of Technology, South Africa
+</td></tr>
+      <tr><td class="border px-2 py-1">2</td><td class="border px-2 py-1">Dr. Ajay Sharma</td><td class="border px-2 py-1">Keynote Speaker
+        (International)</td><td class="border px-2 py-1">Marie Curie Foundation Scholar, Faculty of Information & Communication Technology Room L, Level 6, Block A, Malta
+</td></tr>
+      <tr><td class="border px-2 py-1">3</td><td class="border px-2 py-1">Dr. Satyaprakash
+</td><td class="border px-2 py-1">Keynote Speaker (International)</td><td class="border px-2 py-1">
+Reliability Manager, Vins Inc., Austin, Texas, USA
+</td></tr>
+      <tr><td class="border px-2 py-1">4</td><td class="border px-2 py-1">Dr. Siti Nurni Huda Mohdhamid</td><td class="border px-2 py-1">Keynote Speaker (International)</td><td class="border px-2 py-1">Professor, Faculty of Halal Industry, University Malaysia Kelantan Jeli
+</td></tr>
+      <tr><td class="border px-2 py-1">5</td><td class="border px-2 py-1">Mr. Ambarees Aladyan
+</td><td class="border px-2 py-1">Keynote Speaker (International)</td><td class="border px-2 py-1">Research Engineer, Compunet, Inc., Southlake, TX/Pittsboro, NY, USA
+</td></tr>
+      <tr><td class="border px-2 py-1">6</td><td class="border px-2 py-1">Dr. Rudiger Franke</td><td class="border px-2 py-1">Keynote Speaker
+        (International)
+      </td><td class="border px-2 py-1">CTO, Pepperl+Fuchs, Metrology and Technologies, Germany
+</td></tr>
+      <tr><td class="border px-2 py-1">7</td><td class="border px-2 py-1">Ms. Arpita Soni
+</td><td class="border px-2 py-1">Keynote Speaker</td><td class="border px-2 py-1">Senior Technical Program Manager, Infosys, USA</td></tr>
+      <tr><td class="border px-2 py-1">8</td><td class="border px-2 py-1">Dr. Pehchu Rai Orelha
+</td><td class="border px-2 py-1">Keynote Speaker</td><td class="border px-2 py-1">Professor/Head, Data Science, Endja Al Division, Reliance Jio Platforms Ltd., Bangalore 560103, India
+</td></tr>
+      <tr><td class="border px-2 py-1">9</td><td class="border px-2 py-1">Dr. Suresh Singh
+</td><td class="border px-2 py-1">Keynote Speaker</td><td class="border px-2 py-1">Assistant Professor, Head Central Computer Centre, Computer Science & Engineering, National Institute of Technology, Srinagar, Pauri (Garhwal), Uttarakhand 246174
+</td></tr>
+      <tr><td class="border px-2 py-1">10</td><td class="border px-2 py-1">Dr. M. Junaid Ahmest
+</td><td class="border px-2 py-1">Keynote Speaker</td><td class="border px-2 py-1">Professor, Aligarh Muslim University, Aligarh (U.P.), India
+</td></tr>
+      <tr><td class="border px-2 py-1">11</td><td class="border px-2 py-1">Dr. K. M. Mesharam
+</td><td class="border px-2 py-1">Keynote Speaker</td><td class="border px-2 py-1">Professor, Dept. of ECE, IIT(BHU)
+</td></tr>
+      <tr><td class="border px-2 py-1">12</td><td class="border px-2 py-1">Dr. Priyush Chaudhary
+</td><td class="border px-2 py-1">Keynote Speaker</td><td class="border px-2 py-1">General Manager (Electronics), ONGC Green Limited Oil and Natural Gas Corporation Ltd., Noida, UP
+</td></tr>
+      <tr><td class="border px-2 py-1">13</td><td class="border px-2 py-1">Dr. Tanvir Ahmad
+r</td><td class="border px-2 py-1">Keynote Speaker</td><td class="border px-2 py-1">Professor, Dept. of Computer Science & Engineering, Jamia Millia Islamia, New Delhi
+</td></tr>
+      <tr><td class="border px-2 py-1">14</td><td class="border px-2 py-1">Dr. Venkish Kumar Ray
+</td><td class="border px-2 py-1">Keynote Speaker</td><td class="border px-2 py-1">
+Assistant Professor, SDGI Gautam Buddha University, Greater Noida, UP
+</td></tr>
+      <tr><td class="border px-2 py-1">15</td><td class="border px-2 py-1">Mr. Vibbor Bhatnagar
+</td><td class="border px-2 py-1">Keynote Speaker</td><td class="border px-2 py-1">Presales Technical Architect-Google Eco System, HCLTECH, Noida
+</td></tr>
+      <tr><td class="border px-2 py-1">16</td><td class="border px-2 py-1">Ms. Sukanya Komatam
+</td><td class="border px-2 py-1">Keynote Speaker</td><td class="border px-2 py-1">Senior Manager of Enterprise Data Governance and Data Science, Department of Information Technology, Volta Partners, Texas, USA
+</td></tr>
+      <tr><td class="border px-2 py-1">17</td><td class="border px-2 py-1">Dr. Rajeev Singh Yaduvanshi
+</td><td class="border px-2 py-1">Keynote Speaker</td><td class="border px-2 py-1">Professor, Dept. of Electronics & Communication Engineering, Netaji Subhas University of Technology, New Delhi
+</td></tr>
+      <tr><td class="border px-2 py-1">18</td><td class="border px-2 py-1">Dr. Gajendra Pradhan
+</td><td class="border px-2 py-1">Keynote Speaker</td><td class="border px-2 py-1">Associate Professor, Dept. of Electronics & Communication Engineering, NIT Patna
+</td></tr>
+      <tr><td class="border px-2 py-1">19</td><td class="border px-2 py-1">Dr. Sanjay Kumar Singh</td><td class="border px-2 py-1">Keynote Speaker</td><td class="border px-2 py-1">Director,MIET,Meerut</td></tr>
+    </tbody>
+  </table>
+</div>
+
+    </main>
+
+ <!-- Footer -->
+   <div class="w-full h-auto px-1 bg-[#AD2621] font-montserrat text-white pt-8 pb-12">
+    <div class="flex flex-col md:flex-row justify-between px-4 md:px-[24px] gap-8 md:gap-[40px]">
+      <!-- 1. Logo and Contact -->
+      <div class="flex flex-col w-full md:w-2/4">
+        <div class="flex flex-col sm:flex-row items-center sm:items-start">
+          <img src="assets/gcet_footer.png" alt="" class="w-[140px] md:w-[310px] h-auto mt-4 md:mt-[60px] ml-0 md:ml-[24px] max-w-full">
+          
+        </div>
+        <div class="text-white mt-6 md:mt-[27px] ml-0 md:ml-[32px] font-bold text-base md:text-[24px] leading-[27px]">
+          I3CSET-2026<br>
+          GALGOTIAS COLLEGE OF <br>ENGINEERING AND TECHNOLOGY
+        </div>
+        <div class="mt-6 md:mt-[40px] ml-0 md:ml-[32px]">
+          <div class="text-base md:text-[24px] font-bold mb-2">CONTACT US</div>
+          <div class="text-sm md:text-[20px] leading-[27px]">
+          CONFERENCE CHAIR (I3CSET-2026),
+           <br/>
+           DEPARTMENT OF ELECTRONICS AND COMMUNICATION (ECE),
+
+            <br>
+            Galgotias College of Engineering and Technology,
+            Knowledge Park II, Greater-Noida, UP 201310, India
+          </div>
+          <div class="flex flex-col md:flex-row mt-6 md:mt-[40px] gap-2">
+            <div class="font-bold text-base md:text-[24px]">
+              EMAIL <span class="text-sm md:text-[20px] font-medium ml-2 md:ml-6">: i3cset2025@galgotiacollege.edu
+</span>
+            </div>
+          </div>
+          <div class="flex flex-col md:flex-row gap-2 py-y md:py-4">
+            <div class="font-bold text-base md:text-[24px]">
+              PHONE <span class="text-sm md:text-[20px] font-medium ml-2">9412414856, 9953235546, 9871224481, 9811143811
+    </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 2. Quick Links -->
+      <div class="w-full md:w-1/3 px-0 md:px-4 pt-8 md:pt-36">
+        <div class="text-xl md:text-[30px] font-bold mb-4 mt-6 md:mt-12">QUICK LINKS</div>
+        <div class="grid grid-cols-2 gap-x-3 text-base md:text-[20px] leading-[35px] font-medium">
+          <ul class="space-y-1 mt-5">
+            <li><a href="index.html" class="hover:underline">Home</a></li>
+            <li><a href="authors.html" class="hover:underline">For Authors</a></li>
+           
+            <li><a href="committee.html" class="hover:underline">Committee</a></li>
+             <li><a href="speakers.html" class="hover:underline">Speakers</a></li>
+            <li><a href="paper-sub-guidelines.html" class="hover:underline">Paper Submission </a></li>
+           
+          </ul>
+          <ul class="space-y-1 mt-5">
+                <li><a href="registration.html" class="hover:underline">Registration</a></li>
+             <li><a href="prevconf.html" class="hover:underline">Past Conference</a></li>
+               <li><a href="https://docs.google.com/spreadsheets/d/189VMSkaFoPcZd-fj2uSBocOGQPyreAnV3f_6PiUa7Jw/edit?usp=sharing" class="hover:underline">Track Schedule</a></li>
+              <li><a href="venue.html" class="hover:underline">Venue</a></li>
+            <li><a href="contact.html" class="hover:underline">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="mt-6 md:mt-9 flex space-x-4">
+          <a href="#"><img src="assets/fb_footer.png" alt="Facebook" class="w-[28px] md:w-[38px] h-[28px] md:h-[40px]"></a>
+          <a href="#"><img src="assets/twitter_footer.png" alt="Twitter" class="w-[26px] md:w-[36px] h-[26px] md:h-[36px]"></a>
+          <a href="#"><img src="assets/linkedin_footer.png" alt="LinkedIn" class="w-[26px] md:w-[36px] h-[26px] md:h-[37px]"></a>
+        </div>
+      </div>
+      <!-- 3. Map -->
+      <div class="w-full md:w-1/3 px-0 md:px-4 pt-8 md:pt-16">
+        <div class="text-lg md:text-[28px] font-bold mb-3">CONFERENCE VENUE</div>
+        <div class="w-full h-[180px] md:h-[385px]">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.7439881865093!2d77.49522507574191!3d28.45713287576099!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce565f0000001%3A0x548952c90b21eae1!2sGCET!5e0!3m2!1sen!2sin!4v1749258619239!5m2!1sen!2sin"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            class="rounded-lg shadow-md">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <!-- Copyright -->
+    <div class="w-full h-auto py-4 bg-[#FFF1F1] font-montserrat text-base md:text-[22px] font-medium flex items-center justify-center">
+      <span class="text-[#AD2621] text-center">© I3CSET-2026 Galgotias College of Engineering and Technology All rights reserved</span>
+    </div>
+
+    <!-- Carousel Script -->
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const slides = document.querySelectorAll('.carousel-slide');
+        const dots = document.querySelectorAll('.carousel-dot');
+        let currentSlide = 0;
+        const slideInterval = 3000;
+        let interval;
+
+        function showSlide(idx) {
+          slides.forEach((slide, i) => slide.classList.toggle('active', i === idx));
+          dots.forEach((dot, i) => dot.classList.toggle('bg-red-700', i === idx));
+          currentSlide = idx;
+        }
+        function nextSlide() { showSlide((currentSlide + 1) % slides.length); }
+        function prevSlide() { showSlide((currentSlide - 1 + slides.length) % slides.length); }
+        interval = setInterval(nextSlide, slideInterval);
+
+        document.getElementById('nextBtn').onclick = () => { nextSlide(); clearInterval(interval); };
+        document.getElementById('prevBtn').onclick = () => { prevSlide(); clearInterval(interval); };
+        dots.forEach((dot, i) => dot.onclick = () => { showSlide(i); clearInterval(interval); });
+
+        showSlide(0);
+      });
+
+      // Mobile menu
+      const menuBtn = document.getElementById('menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      menuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+    </script>
+</body>
+</html>

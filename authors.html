@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Author | I3CSET-2026</title>
+    <link href="/dist/output.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-montserrat ">
+    <!-- Top section -->
+  <div class="w-full bg-[#FFF1F1] py-2">
+    <div class="flex flex-col md:flex-row items-center justify-between px-2 md:px-8 gap-2">
+      <img src="assets/gcet_logo.png" alt="" class="w-[140px] md:w-[277px] h-auto max-w-full">
+      <div class="text-base md:text-2xl font-bold text-center px-2">
+        International Conference on Computing, Communication and Sustainable Energy Technologies (I3CSET-2026)
+      </div>
+      <img src="assets/routledge_logo.png" alt="" class="w-[100px] md:w-[240px] h-auto max-w-full mt-2 md:mt-0">
+    </div>
+  </div>
+  <!-- Navbar -->
+<nav class="sticky top-0 z-50 w-full bg-[#AD2621] font-montserrat text-white">
+  <div class="flex items-center justify-between px-2 md:px-8 h-[62px]">
+    <!-- Hamburger for mobile -->
+    <div class="md:hidden flex items-center">
+      <button id="menu-btn" class="focus:outline-none" aria-label="Open Menu">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <!-- Desktop menu -->
+    <div id="desktop-menu" class="hidden md:flex h-full w-full min-w-max">
+      <a href="index.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Home</a>
+      <a href="authors.html" class="flex-1 font-medium  text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">For Authors</a>
+      <a href="paper-sub-guidelines.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Paper Submission </a>
+      <a href="speakers.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Speakers</a>
+      <a href="registration.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Registration</a>
+      <a href="committee.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Committee</a>
+           <a href="prevconf.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Past Conference</a>
+           <a href="sponsorship.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Sponsor</a>
+           
+        <a href="venue.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Venue</a>
+      
+        <a href="contact.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Contact Us</a>
+    </div>
+  </div>
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="md:hidden hidden flex-col bg-[#AD2621] w-full">
+    <a href="index.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Home</a>
+    <a href="authors.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">For Authors</a>
+    <a href="paper-sub-guidelines.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Paper Submission</a>
+    <a href="speakers.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Speakers</a>
+    <a href="registration.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Registration</a>
+    <a href="committee.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Committee</a>
+    <a href="prevconf.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Past Conference</a>
+    <a href="sponsorship.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Sponsor</a>
+     
+    <a href="venue.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Venue</a>
+    <a href="contact.html" class="block w-full text-center py-3 hover:font-bold hover:bg-white hover:text-[#AD2621]">Contact Us</a>
+  </div>
+</nav>
+
+
+
+    <main>
+         <!-- Hero Section -->
+  <section class="relative bg-red-200 py-8 md:py-12 mb-6 md:mb-8">
+    <div class="max-w-4xl mx-auto px-3 sm:px-6 md:px-4 relative z-10 text-center">
+        <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold text-red-900 mb-2 leading-tight">
+            For Authors
+        </h1>
+        <p class="text-base sm:text-lg text-red-700">
+           
+        </p>
+    </div>
+</section>
+
+        <section class="py-4 px-4 md:px-[38px] md:py-10">
+            <!-- Heading -->
+            <section class="mb-2">
+                <p class="mb-2 text-justify text-xl">
+                   All accepted and presented quality papers will be indexed by Scopus.
+
+
+
+                </p>
+                <br>
+                
+                <p class="mb-2 text-justify text-xl">
+                    Authors are encouraged to contribute research papers, review articles, and case studies that highlight recent innovations, practical implementations, or theoretical breakthroughs in the following thematic areas:
+
+
+                </p>
+                </section>
+                </section>
+
+                <section class="py-2 px-4 md:px-[38px] md:py-2">
+          <!--Track-->
+            <section class="mb-8">
+                <p class="mb-2 text-justify  text-red-800 font-bold text-xl">
+                    Track 1: Communication Systems and 6G Technologies
+                </p>
+                <p class="mb-3 text-justify text-lg ">Communication Protocols and 6G, Wireless and Mobile Communications & Technologies, Communication Theory, Digital Communication, Satellite Communication, Telecommunication and Networking, Communication Systems, Telecommunication Technologies, Green Communication, Environment-sustainable Communications.
+
+                </p>
+                
+            </section>
+        </section>
+        <section class="py-2 px-4 md:px-[38px] md:py-2 ">
+          <!--Track-->
+            <section class="mb-8">
+                <p class="mb-2 text-justify  text-red-800 font-bold text-xl">
+                    Track 2: Signal, Image & Multimedia Processing
+                </p>
+                <p class="mb-3 text-justify text-lg ">DSP Algorithms and Architectures, Digital Signal Processing, Signal and Image Processing, Image Processing, Multimedia Processing, Multimedia Engineering.
+
+
+                </p>
+                
+            </section>
+        </section>
+        <section class="py-2 px-4 md:px-[38px] md:py-2">
+          <!--Track-->
+            <section class="mb-8">
+                <p class="mb-2 text-justify  text-red-800 font-bold text-xl">
+                    Track 3: Embedded Systems, IoT & Cyber-Physical Networks
+                </p>
+                <p class="mb-3 text-justify text-lg">IoT and Embedded Systems, Embedded Systems, Wireless Sensor Networks, Ad hoc Networks, Robotics, Control Systems and Theory.
+
+
+                </p>
+                
+            </section>
+        </section>
+        <section class="py-2 px-4 md:px-[38px] md:py-2">
+          <!--Track-->
+            <section class="mb-8">
+                <p class="mb-2 text-justify  text-red-800 font-bold text-xl">
+                    Track 4: Antennas, Propagation & Microwave Technologies
+
+                </p>
+                <p class="mb-3 text-justify  text-lg">Antenna and Propagation, Microwave Communication, Optical Communications, Opto Electronics and Optical Communication, Photonics.
+
+
+                </p>
+                
+            </section>
+        </section>
+        <section class="py-2 px-4 md:px-[38px] md:py-2">
+          <!--Track-->
+            <section class="mb-8">
+                <p class="mb-2 text-justify  text-red-800 font-bold text-xl">
+                   Track 5: Cybersecurity, Blockchain & Information Technologies
+
+                </p>
+                <p class="mb-3 text-justify text-lg">Cybersecurity and Blockchain Technologies, Network Security, Information Theory, Information Theory and Coding Theory, Information Technologies and Applications, Information Technology Application, Data Communications.
+
+
+                </p>
+                
+            </section>
+        </section>
+        <section class="py-2 px-4 md:px-[38px] md:py-2">
+          <!--Track-->
+            <section class="mb-8">
+                <p class="mb-2 text-justify  text-red-800 font-bold text-xl">
+                    Track 6: Artificial Intelligence, Machine Learning & Data Science
+
+                </p>
+                <p class="mb-3 text-justify text-lg ">Artificial Intelligence and Machine Learning, Pattern Analysis and Classification, Pattern Recognition and Image Processing, Big Data Analytics and Data Sciences, Optimization Techniques, Software and Database Systems, Bioinformatics and Scientific Computing.
+
+
+                </p>
+                
+            </section>
+        </section>
+
+        <section class="py-2 px-4 md:px-[38px] md:py-2">
+          <!--Track-->
+            <section class="mb-8">
+                <p class="mb-2 text-justify  text-red-800 font-bold text-xl">
+                    Track 7: Electronic Design, VLSI & Digital Circuits
+
+
+                </p>
+                <p class="mb-3 text-justify text-lg ">Circuit and System, Discrete Electronics Circuits, VLSI Design, Computer Architecture and Systems.
+
+
+
+
+                </p>
+                
+            </section>
+        </section>
+<section class="py-2 px-4 md:px-[38px] md:py-2">
+          <!--Track-->
+            <section class="mb-8">
+                <p class="mb-2 text-justify  text-red-800 font-bold text-xl">
+                    Track 8: Cloud, Quantum & Advanced Computing Paradigms
+
+                </p>
+                <p class="mb-3 text-justify text-lg ">Cloud, Edge and Quantum Computing, Engineering Education, Engineering Management, Social Implications of Technology.
+
+
+
+                </p>
+                
+            </section>
+        </section>
+<section class="py-2 px-4 md:px-[38px] md:py-2">
+          <!--Track-->
+            <section class="mb-8">
+                <p class="mb-2 text-justify  text-red-800 font-bold text-xl">
+                    Track 9: Sustainable Computing, Smart Energy & Green Technologies
+
+
+                </p>
+                <p class="mb-3 text-justify text-lg ">Sustainable Computing and Green IT, Power and Energy, Smart Grids and Renewable Energy Systems, Disasters and Humanitarian Technology.
+
+
+
+                </p>
+                
+            </section>
+        </section>
+<section class="py-2 px-4 md:px-[38px] md:py-2">
+          <!--Track-->
+            <section class="mb-8">
+                <p class="mb-2 text-justify  text-red-800 font-bold text-xl">
+                    Track 10: Biomedical Systems, Bioelectronics & Oceanic Engineering
+                </p>
+                <p class="mb-3 text-justify text-lg">Biomedical Engineering, Bioelectronics and Biosensors, Marine and Offshore Engineering.
+
+
+
+                </p>
+                
+            </section>
+        </section>
+<section class="py-2 px-4 md:px-[38px] md:py-2">
+          <!--Track-->
+            <section class="mb-8">
+                <p class="mb-2 text-justify  text-red-800 font-bold text-xl">
+                    Track 11: Miscellaneous and Interdisciplinary Topics
+
+                </p>
+                <p class="mb-3 text-justify text-lg">Social Implications of Technology, Engineering Education, Engineering Management, Emerging Interdisciplinary Applications, Multidisciplinary Research Integration, Technological Innovation for Society, Applications in Agriculture, Disaster Mitigation Technologies.
+
+
+
+                </p>
+                 <p class="text-justify text-lg mb-2 mt-6 font-bold">Dr. Rajiv Kumar Nath nominated as special track coordinator for Track 5, Track 6, and Track 8.</p>
+                
+              
+            </section>
+           
+        </section>
+
+
+        
+
+<!-- Footer -->
+   <div class="w-full h-auto px-1 bg-[#AD2621] font-montserrat text-white pt-8 pb-12">
+    <div class="flex flex-col md:flex-row justify-between px-4 md:px-[24px] gap-8 md:gap-[40px]">
+      <!-- 1. Logo and Contact -->
+      <div class="flex flex-col w-full md:w-2/4">
+        <div class="flex flex-col sm:flex-row items-center sm:items-start">
+          <img src="assets/gcet_footer.png" alt="" class="w-[140px] md:w-[310px] h-auto mt-4 md:mt-[60px] ml-0 md:ml-[24px] max-w-full">
+          
+        </div>
+        <div class="text-white mt-6 md:mt-[27px] ml-0 md:ml-[32px] font-bold text-base md:text-[24px] leading-[27px]">
+          I3CSET-2026<br>
+          GALGOTIAS COLLEGE OF <br>ENGINEERING AND TECHNOLOGY
+        </div>
+        <div class="mt-6 md:mt-[40px] ml-0 md:ml-[32px]">
+          <div class="text-base md:text-[24px] font-bold mb-2">CONTACT US</div>
+          <div class="text-sm md:text-[20px] leading-[27px]">
+          CONFERENCE CHAIR (I3CSET-2026),
+           <br/>
+           DEPARTMENT OF ELECTRONICS AND COMMUNICATION (ECE),
+
+            <br>
+            Galgotias College of Engineering and Technology,
+            Knowledge Park II, Greater-Noida, UP 201310, India
+          </div>
+          <div class="flex flex-col md:flex-row mt-6 md:mt-[40px] gap-2">
+            <div class="font-bold text-base md:text-[24px]">
+              EMAIL <span class="text-sm md:text-[20px] font-medium ml-2 md:ml-6">: i3cset2025@galgotiacollege.edu
+</span>
+            </div>
+          </div>
+          <div class="flex flex-col md:flex-row gap-2 py-y md:py-4">
+            <div class="font-bold text-base md:text-[24px]">
+              PHONE <span class="text-sm md:text-[20px] font-medium ml-2">9412414856, 9953235546, 9871224481, 9811143811
+    </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 2. Quick Links -->
+      <div class="w-full md:w-1/3 px-0 md:px-4 pt-8 md:pt-36">
+        <div class="text-xl md:text-[30px] font-bold mb-4 mt-6 md:mt-12">QUICK LINKS</div>
+        <div class="grid grid-cols-2 gap-x-3 text-base md:text-[20px] leading-[35px] font-medium">
+          <ul class="space-y-1 mt-5">
+            <li><a href="index.html" class="hover:underline">Home</a></li>
+            <li><a href="authors.html" class="hover:underline">For Authors</a></li>
+           
+            <li><a href="committee.html" class="hover:underline">Committee</a></li>
+             <li><a href="speakers.html" class="hover:underline">Speakers</a></li>
+            <li><a href="paper-sub-guidelines.html" class="hover:underline">Paper Submission </a></li>
+           
+          </ul>
+          <ul class="space-y-1 mt-5">
+                <li><a href="registration.html" class="hover:underline">Registration</a></li>
+             <li><a href="prevconf.html" class="hover:underline">Past Conference</a></li>
+               <li><a href="https://docs.google.com/spreadsheets/d/189VMSkaFoPcZd-fj2uSBocOGQPyreAnV3f_6PiUa7Jw/edit?usp=sharing" class="hover:underline">Track Schedule</a></li>
+              <li><a href="venue.html" class="hover:underline">Venue</a></li>
+            <li><a href="contact.html" class="hover:underline">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="mt-6 md:mt-9 flex space-x-4">
+          <a href="#"><img src="assets/fb_footer.png" alt="Facebook" class="w-[28px] md:w-[38px] h-[28px] md:h-[40px]"></a>
+          <a href="#"><img src="assets/twitter_footer.png" alt="Twitter" class="w-[26px] md:w-[36px] h-[26px] md:h-[36px]"></a>
+          <a href="#"><img src="assets/linkedin_footer.png" alt="LinkedIn" class="w-[26px] md:w-[36px] h-[26px] md:h-[37px]"></a>
+        </div>
+      </div>
+      <!-- 3. Map -->
+      <div class="w-full md:w-1/3 px-0 md:px-4 pt-8 md:pt-16">
+        <div class="text-lg md:text-[28px] font-bold mb-3">CONFERENCE VENUE</div>
+        <div class="w-full h-[180px] md:h-[385px]">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.7439881865093!2d77.49522507574191!3d28.45713287576099!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce565f0000001%3A0x548952c90b21eae1!2sGCET!5e0!3m2!1sen!2sin!4v1749258619239!5m2!1sen!2sin"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            class="rounded-lg shadow-md">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <!-- Copyright -->
+    <div class="w-full h-auto py-4 bg-[#FFF1F1] font-montserrat text-base md:text-[22px] font-medium flex items-center justify-center">
+        <span class="text-[#AD2621] text-center">© I3CSET-2026  • Galgotias College of Engineering and Technology • All rights reserved</span>
+    </div>
+
+    <!-- Add this script just before </body> -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        // Optional: close mobile menu when clicking a link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>

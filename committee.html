@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Committee | I3CSET-2026</title>
+    <link href="/dist/output.css" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      /* Fade-in animation for headings and cards */
+      @keyframes fadeInUp {
+        from { opacity: 0; transform: translateY(30px);}
+        to { opacity: 1; transform: translateY(0);}
+      }
+      .animate-fade-in {
+        animation: fadeInUp 0.8s cubic-bezier(.4,0,.2,1) both;
+      }
+    </style>
+</head>
+<body class="font-montserrat bg-[#FFF8F8]">
+    <!-- Top section -->
+    <div class="w-full bg-[#FFF1F1]">
+        <div class="flex flex-col md:flex-row items-center justify-between px-2 md:px-8 py-2 gap-2">
+            <img src="assets/gcet_logo.png" alt="" class="w-[180px] md:w-[277px] h-auto max-w-full">
+            <div class="text-lg md:text-2xl font-montserrat text-center font-bold mt-2 md:mt-0 px-2">
+                International Conference on Computing, Communication and Sustainable Energy Technologies (I3CSET-2026)
+            </div>
+            <img src="assets/routledge_logo.png" alt="" class="w-[140px] md:w-[240px] h-auto max-w-full mt-2 md:mt-0">
+        </div>
+    </div>
+
+  <!-- Navbar -->
+<nav class="sticky top-0 z-50 w-full bg-[#AD2621] font-montserrat text-white">
+  <div class="flex items-center justify-between px-2 md:px-8 h-[62px]">
+    <!-- Hamburger for mobile -->
+    <div class="md:hidden flex items-center">
+      <button id="menu-btn" class="focus:outline-none" aria-label="Open Menu">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+    <!-- Desktop menu -->
+    <div id="desktop-menu" class="hidden md:flex h-full w-full min-w-max">
+      <a href="index.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Home</a>
+      <a href="authors.html" class="flex-1 font-medium  text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">For Authors</a>
+      <a href="paper-sub-guidelines.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Paper Submission </a>
+      <a href="speakers.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Speakers</a>
+      <a href="registration.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Registration</a>
+      <a href="committee.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Committee</a>
+           <a href="prevconf.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Past Conference</a>
+           <a href="sponsorship.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Sponsor</a>
+            <a href="" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Track Schedule</a>
+        <a href="venue.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Venue</a>
+      
+        <a href="contact.html" class="flex-1 font-medium text-center py-3 transition-all duration-300 hover:font-bold hover:bg-white hover:text-[#AD2621]">Contact Us</a>
+    </div>
+  </div>
+  <!-- Mobile menu -->
+  <div id="mobile-menu" class="md:hidden hidden flex-col bg-[#AD2621] w-full">
+    <a href="index.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Home</a>
+    <a href="authors.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">For Authors</a>
+    <a href="paper-sub-guidelines.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Paper Submission</a>
+    <a href="speakers.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Speakers</a>
+    <a href="registration.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Registration</a>
+    <a href="committee.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Committee</a>
+    <a href="prevconf.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Past Conference</a>
+    <a href="sponsorship.html" class="block w-full text-center py-3 border-b border-white hover:font-bold hover:bg-white hover:text-[#AD2621]">Sponsor</a>
+    
+    <a href="contact.html" class="block w-full text-center py-3 hover:font-bold hover:bg-white hover:text-[#AD2621]">Contact Us</a>
+  </div>
+</nav>
+
+<main>
+  <!-- Hero Section -->
+  <section class="relative bg-gradient-to-r from-[#FFF1F1] via-pink-50 to-[#FFF1F1] py-16 mb-12 shadow-lg overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-br from-[#AD2621]/10 via-white/60 to-pink-100/30 pointer-events-none"></div>
+    <div class="max-w-4xl mx-auto px-4 relative z-10 text-center">
+      <h1 class="text-5xl md:text-6xl font-extrabold bg-gradient-to-r from-[#AD2621] via-red-600 to-pink-500 bg-clip-text text-transparent drop-shadow-xl flex items-center justify-center gap-3 mb-4 animate-fade-in">
+        Committee
+      </h1>
+      <p class="text-2xl md:text-3xl text-red-700 mt-2 font-semibold tracking-wide animate-fade-in">Meet the Patrons, Chairs, and Committees of I3CSET-2026</p>
+    </div>
+  </section>
+
+  <section class="py-10 md:py-16 bg-white">
+    <div class="container mx-auto px-2 md:px-4">
+
+      <!-- Advisory Committee Members -->
+      <h2 class="flex items-center gap-3 text-3xl md:text-4xl font-extrabold bg-gradient-to-r from-[#AD2621] via-red-600 to-pink-500 bg-clip-text text-transparent mb-8 pb-2 border-b-4 border-red-200 shadow-sm animate-fade-in">
+        Advisory Committee Members
+      </h2>
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10 mb-10 mt-8">
+        <!-- Member Card Example -->
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/Prof JP Pandey.jpg" alt="Prof. J P Pandey"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. J P Pandey</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Vice Chancellor</div>
+          <div class="text-xs text-gray-500 text-center">AKTU Lucknow, UP</div>
+        </div>
+
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/prof jai prakash saini.jpeg" alt="Prof. Jai Prakash Saini"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. Jai Prakash Saini</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Vice Chancellor</div>
+          <div class="text-xs text-gray-500 text-center">MMMUT, Gorakhpur</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/prof prateek sharma.jpeg" alt="Prof. Prateek Sharma"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. Prateek Sharma</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Vice Chancellor</div>
+          <div class="text-xs text-gray-500 text-center">DTU, Delhi</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/prof anand srivastava.jpeg" alt="Prof. Anand Srivastava"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. Anand Srivastava</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Vice Chancellor</div>
+          <div class="text-xs text-gray-500 text-center">NSUT, Delhi</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/prof  onkar singh.jpeg" alt="Dr. Onkar Singh"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Onkar Singh</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Vice Chancellor</div>
+          <div class="text-xs text-gray-500 text-center">Uttarakhand Technical University (UTU)</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/dr. manmohan singh chauhan.jpeg" alt="Dr. Manmohan Singh Chauhan"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Manmohan Singh Chauhan</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Vice Chancellor</div>
+          <div class="text-xs text-gray-500 text-center">Govind Ballabh Pant University of Agriculture and Technology,Pantnagar</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/prof S.k. tomar.jpeg" alt="Prof. S.K. Tomar"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. S.K. Tomar</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Vice Chancellor</div>
+          <div class="text-xs text-gray-500 text-center">J.C. Bose University of Science and Technology, YMCA, Faridabad</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/dr vikas maheswari.jpeg" alt="Dr. Vikas Maheshwari"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Vikas Maheshwari</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Vice Chancellor</div>
+          <div class="text-xs text-gray-500 text-center">Guru Nanak Institutions Technical Campus, Hyderabad, Andhra Pradesh</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/dr. jamil ahmad.jpeg" alt="Dr. M. Jamil Ahmad"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. M. Jamil Ahmad</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1"></div>
+          <div class="text-xs text-gray-500 text-center">Aligarh Muslim University, Aligarh, Uttar Pradesh</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/prof lalit kumar awasthi.jpeg" alt="Prof. Lalit Kumar Awasthi"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. Lalit Kumar Awasthi</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Professor and Director</div>
+          <div class="text-xs text-gray-500 text-center">National Institute of Technology, Uttarakhand</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/simran khokha.jpeg" alt="Simran Khokha"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Simran Khokha</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Product Manager</div>
+          <div class="text-xs text-gray-500 text-center">Infineon Technologies, Germany</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/dr siti nuural.jpeg" alt="Dr. Siti Nuurul Huda Binti Mohammad Azmin"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Siti Nuurul Huda Binti Mohammad Azmin</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">
+Professor Faculty of Agro-Based Industry</div>
+          <div class="text-xs text-gray-500 text-center">Jeli Campus, University Malaysia Kelantan</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/dr. agbotiname.jpeg" alt="Prof. (Dr.) Agbotiname Lucky Imoize"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) Agbotiname Lucky Imoize</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Professor </div>
+          <div class="text-xs text-gray-500 text-center">University of Lagos, Akoka, Lagos 100213, Nigeria</div>
+        </div>
+
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/dr ajay kumar.jpeg" alt="Prof. (Dr.) AJAY KUMAR"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) AJAY KUMAR</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Vice Chancellor</div>
+          <div class="text-xs text-gray-500 text-center">DEV BHOOMI UTTARAKHAND UNIVERSITY, Dehradun, Uttarakhand</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/dr amit rai.jpeg" alt="Dr. Amit Rai"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Amit Rai</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Intelligent System Laboratory</div>
+          <div class="text-xs text-gray-500 text-center"> Busan, South Korea</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/prof philip s.jpeg" alt="Prof. Philip S. Yu"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. Philip S. Yu</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Professor></div>
+          <div class="text-xs text-gray-500 text-center">University of Illinois Chicago, USA</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/prof prabhakar tiwari.jpeg" alt="Prof. (Dr.) Prabhakar Tiwari"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) Prabhakar Tiwari</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Professor</div>
+          <div class="text-xs text-gray-500 text-center">MMMUT, Gorakhpur</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/lajos hanzo.jpeg" alt="Prof. Lajos Hanzo"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. Lajos Hanzo</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Professor</div>
+          <div class="text-xs text-gray-500 text-center">University of Southampton, UK</div>
+        </div>
+
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/h. vincent poor.jpeg" alt="Prof. H. Vincent Poor"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. H. Vincent Poor</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Professor</div>
+          <div class="text-xs text-gray-500 text-center">Princeton University, USA</div>
+        </div>
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/animesh mukherjee.jpeg" alt="Prof. Animesh Mukherjee"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. Animesh Mukherjee</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of Computer Science and Engineering</div>
+          <div class="text-xs text-gray-500 text-center"> Indian Institute of Technology (IIT) Kharagpur</div>
+        </div>
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/aritr hazra.jpeg" alt="Prof. Aritra Hazra"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. Aritra Hazra</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of Computer Science and Engineering</div>
+          <div class="text-xs text-gray-500 text-center"> Indian Institute of Technology (IIT) Kharagpur</div>
+        </div>
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/sandeep kumar gag.jpg" alt="Dr. Sandeep Kumar Garg"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Sandeep Kumar Garg</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of Computer Science and Engineering</div>
+          <div class="text-xs text-gray-500 text-center"> Indian Institute of Technology (IIT) Roorkee</div>
+        </div>
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/shahbaj khan.jpeg" alt="Dr. Shahbaz Khan"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Shahbaz Khan</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of Computer Science and Engineering</div>
+          <div class="text-xs text-gray-500 text-center"> Indian Institute of Technology (IIT) Roorkee</div>
+        </div>
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/Dr. Venkata Ramana Badarla.jpeg" alt="Dr. Venkata Ramana Badarla"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Venkata Ramana Badarla</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of Computer Science and Engineering</div>
+          <div class="text-xs text-gray-500 text-center"> Indian Institute of Technology (IIT) Tirupati</div>
+        </div>
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/kalidas.jpeg" alt="Dr. Kalidas Yeturu"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Kalidas Yeturu</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of Computer Science and Engineering</div>
+          <div class="text-xs text-gray-500 text-center"> Indian Institute of Technology (IIT) Tirupati</div>
+        </div>
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/Prof. Deepak Mishra.jpeg" alt="Prof. Deepak Mishra"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. Deepak Mishra</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of Computer Science and Engineering</div>
+          <div class="text-xs text-gray-500 text-center"> Indian Institute of Technology (IIT) Jodhpur</div>
+        </div>
+       
+       
+        <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/Prof. Anand Mishra.jpeg" alt="Prof. Anand Mishra"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. Anand Mishra</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of Computer Science and Engineering</div>
+          <div class="text-xs text-gray-500 text-center"> Indian Institute of Technology,IIT Jodhpur</div>
+        </div>
+        
+         <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+          <div class="relative -mt-12 mb-3">
+            <img src="assets/committee/advisory/dranilkumar (1).jpg" alt="Prof. Anil Kumar"
+              class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+          </div>
+          <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. Anil Kumar</div>
+          <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of Mechanical Engineering</div>
+          <div class="text-xs text-gray-500 text-center">Delhi Technological University, Delhi</div>
+        </div>
+      </div>
+                
+
+                <div class="container mx-auto px-2 md:px-4 mt-12">
+ <h3 class="flex items-center mt-16 gap-3 text-2xl md:text-4xl font-extrabold bg-gradient-to-r from-[#AD2621] via-red-600 to-pink-500 bg-clip-text text-transparent mt-10 mb-6 pb-2 border-b-4 border-red-300 shadow-sm">
+        Technical Committee Members
+      </h3>                
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-10 mb-10 mt-8">
+    <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/advisory/ajeet bharti.jpeg" alt="Mr. Ajeet Kumar Bhartee"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Mr. Ajeet Kumar Bhartee</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1"> Department of CSE</div>
+    <div class="text-xs text-gray-500 text-center">DGI, KP-III, Greater Noida, UP, India</div>
+  </div>
+    <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/d akhilesh kr nit jamshedpur.jpeg" alt="Prof. (Dr.) Akhilesh Kumar"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) Akhilesh Kumar</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Associate Professor</div>
+    <div class="text-xs text-gray-500 text-center">NIT Jamshedpur</div>
+  </div>
+    <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/dr anubhav rawat mnit allahabad.jpg" alt="Prof. (Dr.) Anubhav Rawat"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) Anubhav Rawat</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Associate Professorr</div>
+    <div class="text-xs text-gray-500 text-center">MNNIT Allahabad</div>
+  </div>
+
+    <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/dr arup kr pal ism dhanbad.jpeg" alt="Prof. (Dr.) Arup Kumar Pal"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) Arup Kumar Pal</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Associate Professor</div>
+    <div class="text-xs text-gray-500 text-center">ISM, Dhanbad</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/dr. meghanshu vashista iit bhu.jpeg" alt="Prof. (Dr.) Meghanshu Vashista"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) Meghanshu Vashista</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Professor</div>
+    <div class="text-xs text-gray-500 text-center">IIT BHU</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/dr sandeep joshi bits pilani.webp" alt="Prof. (Dr.) Sandeep Joshi"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) Sandeep Joshi</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Assistant Professor</div>
+    <div class="text-xs text-gray-500 text-center">BITS Pilani</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/dr manoj kumar nit delhi.jpeg" alt="Prof. (Dr.) Manoj Kumar"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) Manoj Kumar</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Professor</div>
+    <div class="text-xs text-gray-500 text-center">NIT,Delhi</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/dr manoj k shukla rec kannauj.jpeg" alt="Prof. (Dr.) Manoj Kumar Shukla"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) Manoj Kumar Shukla</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Director</div>
+    <div class="text-xs text-gray-500 text-center">Rajkiya Engineering College Kannauj</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/dr ravindra k yadav rkgit gzb.jpeg" alt="Prof. (Dr.) Ravindra K Yadav"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) Ravindra K Yadav</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Dean Academics & HOD (ECE)</div>
+    <div class="text-xs text-gray-500 text-center">RAJ KUMAR GOEL INSTITUTE OF TECHNOLOGY, GHAZIABAD</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/dr sudhir kr sharma jaipur national uni jaipur.jpeg" alt="Prof. (Dr.) Sudhir Kumar Sharma"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) Sudhir Kumar Sharma</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Professor & Head, School of Engineering and Technology</div>
+    <div class="text-xs text-gray-500 text-center">Jaipur National University, Jaipur, Rajasthan</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/dr ajay kumar sharma iet lkn.jpeg" alt="Dr. Ajay Kumar Sharma"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Ajay Kumar Sharma</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Professor</div>
+    <div class="text-xs text-gray-500 text-center">IET, AKTU, Lucknow</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/ravikant.jpg" alt="Dr. Ravikant Saini"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Ravikant Saini</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Faculty Member</div>
+    <div class="text-xs text-gray-500 text-center">IIT,Jammu</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/Navneet_Yadav mait delhi.jpg" alt="Prof. (Dr.) Navneet Yadav"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) Navneet Yadav</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Associate Professor</div>
+    <div class="text-xs text-gray-500 text-center">MAIT, Delhi</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/dr v krishna rao kandanvii mnit allahabad.jpg" alt="Prof. (Dr.) V Krishna Rao Kandanvli"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) V Krishna Rao Kandanvli</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Associate Professor</div>
+    <div class="text-xs text-gray-500 text-center">Motilal Nehru National Institute of Technology Allahabad</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/gagan.jpg" alt="Dr. Gagan Raj Gupta"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Gagan Raj Gupta</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of Computer Science and Engineering</div>
+    <div class="text-xs text-gray-500 text-center">Indian Institute of Technology (IIT) Bhilai</div>
+  </div>
+ <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/rishi ranjan.webp" alt="Dr. Rishi Ranjan Singh"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Rishi Ranjan Singh</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of Computer Science and Engineering</div>
+    <div class="text-xs text-gray-500 text-center">Indian Institute of Technology (IIT) Bhilai</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/abhilash jindal.jpeg" alt="Mr. Abhilash Jindal"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Mr. Abhilash Jindal</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of Computer Science and Engineering</div>
+    <div class="text-xs text-gray-500 text-center">Indian Institute of Technology (IIT) Delhi</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/dr sandeep joshi bits pilani.webp" alt="Dr. Sandeep Joshi"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Sandeep Joshi</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Faculty Member</div>
+    <div class="text-xs text-gray-500 text-center">Birla Institute of Technology and Science (BITS), Pilani</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/anmol ratan saxena.jpeg" alt="Dr. Anmol Ratan Saxena"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Anmol Ratan Saxena</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Faculty Member</div>
+    <div class="text-xs text-gray-500 text-center">NIT, Delhi</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/Shailesh_Mishra_NSUT.jpg" alt="Dr. Shailesh Mishra"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Shailesh Mishra</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Faculty Member</div>
+    <div class="text-xs text-gray-500 text-center">(NSUT), Delhi</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/dr jay singh.jpeg" alt="Dr. Jay Singh"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Jay Singh</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of EEE</div>
+    <div class="text-xs text-gray-500 text-center">GLBITM, Greater Noida</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/gayadhar.jpeg" alt="Dr. Gayadhar Pradhan"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Gayadhar Pradhan</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of ECE</div>
+    <div class="text-xs text-gray-500 text-center">NIT Patna, Bihar</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/surender singh.jpeg" alt="Dr. Surendra Singh"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Surendra Singh</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of CSE</div>
+    <div class="text-xs text-gray-500 text-center">NIT Uttarakhand</div>
+  </div>
+   
+   
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/Organizing/Sukanya-Konatam-Globee-Business-Awards.webp" alt="Ms. Sukanya Konatam"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Ms. Sukanya Konatam</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of IT</div>
+    <div class="text-xs text-gray-500 text-center">Vialto Partners, Texas,USA</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/vimlesh.webp" alt="Dr. Vimlesh Kumar Ray"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Vimlesh Kumar Ray</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">School of ICT</div>
+    <div class="text-xs text-gray-500 text-center">Gautam Buddha University, Greater Noida</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/Prof. Frede Blaabjerg.webp" alt="Prof. Frede Blaabjerg"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. Frede Blaabjerg</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Aalborg University</div>
+    <div class="text-xs text-gray-500 text-center">Denmark</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/ghanshyam.jpeg" alt="Dr. Ghanshyam Singh"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Ghanshyam Singh</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">University of Johannesburg</div>
+    <div class="text-xs text-gray-500 text-center">South Africa</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/Dr. Pethuru Raj Chelliah.webp" alt="Dr. Pethuru Raj Chelliah"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Pethuru Raj Chelliah</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Edge AI Division</div>
+    <div class="text-xs text-gray-500 text-center"> Reliance Jio Platforms Ltd., Bangalore</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/Dr. Sanjaikanth.jpeg" alt="Dr. Sanjaikanth"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Sanjaikanth</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Visa Inc.</div>
+    <div class="text-xs text-gray-500 text-center"> Austin, Texas, USA</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/Mr. Anbarasu Aladiyan.jpeg" alt="Mr. Anbarasu Aladiyan"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Mr. Anbarasu Aladiyan</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Compunnel Inc.</div>
+    <div class="text-xs text-gray-500 text-center">Southlake, TX / Plainsboro, NJ, USA</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/Dr. Tanvir Ahmad.jpeg" alt="Dr. Tanvir Ahmad"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Tanvir Ahmad</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of CSE</div>
+    <div class="text-xs text-gray-500 text-center">Jamia Millia Islamia (JMI), Delh</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/Prof. Sumi Helal.jpg.crdownload" alt="Prof. Sumi Helal"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. Sumi Helal</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Professor</div>
+    <div class="text-xs text-gray-500 text-center">Lancaster University, UK / University of Florida, USA</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/Dr. M. Nizamuddin.jpeg" alt="Dr. M. Nizamuddin"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. M. Nizamuddin</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Department of ECE</div>
+    <div class="text-xs text-gray-500 text-center">Jamia Millia Islamia (JMI)</div>
+  </div>
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/bipin.jpeg" alt="Dr. Bipin Kumar Gupta"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Bipin Kumar Gupta
+</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Principal Scientist</div>
+    <div class="text-xs text-gray-500 text-center">CSIR-NPL & AcSIR,Delhi</div>
+  </div>
+
+   <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/technical/alok verma.jpeg" alt="Dr. Alok Kumar Verma"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Alok Kumar Verma</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Senior Scientist</div>
+    <div class="text-xs text-gray-500 text-center">Agency for Science, Technology and Research (A*STAR)</div>
+  </div>
+  </div>
+  
+
+                </div>
+ <h3 class="flex items-center gap-3 text-2xl md:text-4xl font-extrabold bg-gradient-to-r from-[#AD2621] via-red-600 to-pink-500 bg-clip-text text-transparent mt-10 mb-6 pb-2 border-b-4 border-red-300 shadow-sm">
+        Organizing Committee Members
+      </h3>                 <br/>
+ <h5 class="flex items-center gap-3 text-2xl md:text-4xl  font-extrabold bg-gradient-to-r from-[#AD2621] via-red-600 to-pink-500 bg-clip-text text-transparent mt-10 mb-6 pb-2 border-b-4 border-red-300 shadow-sm">
+        Chief Patrons
+      </h5>                 
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6  mt-12">
+  <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/Organizing/Shri Suneel Galgotia.webp" alt="Shri Suneel Galgotia"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Shri Suneel Galgotia</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Chairman</div>
+    <div class="text-xs text-gray-500 text-center">Galgotias Educational Institutions,Greater Noida</div>
+  </div>
+  <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/Organizing/Dr. Dhruv Galgotia.webp" alt="Dr. Dhruv Galgotia"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Dhruv Galgotia</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">CEO</div>
+    <div class="text-xs text-gray-500 text-center">Galgotia Educational Institutions</div>
+  </div>
+</div>
+                <h5 class="flex items-center gap-3 text-2xl md:text-4xl font-extrabold bg-gradient-to-r from-[#AD2621] via-red-600 to-pink-500 bg-clip-text text-transparent mt-10 mb-6 pb-2 border-b-4 border-red-300 shadow-sm">
+        
+        Patron
+      </h5>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 place-items-center  mt-12">
+  <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/Organizing/Prof. (Dr.) Vikram Bali.webp" alt="Prof. (Dr.) Vikram Bali"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) Vikram Bali</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Director,Galgotias College of Engineering and Technology</div>
+    <div class="text-xs text-gray-500 text-center">(GCET), Greater Noida</div>
+  </div>
+</div>
+
+ <h3 class="flex items-center gap-3 text-2xl md:text-4xl font-extrabold bg-gradient-to-r from-[#AD2621] via-red-600 to-pink-500 bg-clip-text text-transparent mt-10 mb-6 pb-2 border-b-4 border-red-300 shadow-sm">
+        Co-Patron
+      </h3>                  <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 place-items-center  mt-12">
+  <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/Organizing/Prof. (Dr.) Brijesh Singh.jpeg" alt="Prof. (Dr.) Brijesh Singh"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Prof. (Dr.) Brijesh Singh</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Dean Academics, Galgotias College of Engineering and Technology</div>
+    <div class="text-xs text-gray-500 text-center">(GCET), Greater Noida</div>
+  </div>
+</div>
+
+ <h5 class="flex items-center gap-3 text-2xl md:text-4xl font-extrabold bg-gradient-to-r from-[#AD2621] via-red-600 to-pink-500 bg-clip-text text-transparent mt-10 mb-6 pb-2 border-b-4 border-red-300 shadow-sm">
+        Organizing Chair
+      </h5>               <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 place-items-center  mt-12">
+  <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/Organizing/rl sir.jpeg" alt="Dr. R. L. Yadav"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. R. L. Yadava</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Galgotias College of Engineering and Technology</div>
+    <div class="text-xs text-gray-500 text-center">(GCET), Greater Noida</div>
+  </div>
+</div>
+ <h5 class="flex items-center gap-3 text-2xl md:text-4xl font-extrabold bg-gradient-to-r from-[#AD2621] via-red-600 to-pink-500 bg-clip-text text-transparent mt-10 mb-6 pb-2 border-b-4 border-red-300 shadow-sm">
+        Organizing Team Members
+      </h5>      
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6  mt-12">
+                    <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/Organizing/Jaspreet-Kaur.jpg" alt="Dr. Jaspreet Kaur"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Jaspreet Kaur</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Professor, Department of EC</div>
+    <div class="text-xs text-gray-500 text-center"> GCET, Greater Noida</div>
+  </div>
+
+    <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/Organizing/Dr-Monika-Bhatnagar_ECE.jpeg" alt="Dr. Monika Bhatnagar"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Monika Bhatnagar</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Assoc. Prof. Department of EC</div>
+    <div class="text-xs text-gray-500 text-center"> GCET, Greater Noida</div>
+  </div>
+
+    <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/Organizing/Mr. Amanpreet Singh Saini.webp" alt="Mr. Amanpreet Singh Saini"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Mr. Amanpreet Singh Saini</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Asst. Prof. Department of EC</div>
+    <div class="text-xs text-gray-500 text-center"> GCET, Greater Noida</div>
+  </div>
+
+    <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/Organizing/DR-SHILPEE_ECE.jpg" alt="Dr. Shilpee Patil"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr. Shilpee Patil</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Assoc. Prof. Department of EC</div>
+    <div class="text-xs text-gray-500 text-center"> GCET, Greater Noida</div>
+  </div>
+
+    <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/Organizing/Alok-Kumar_ECE.jpg" alt="	Mr. Alok Kumar"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Mr. Alok Kumar</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1"> Asst. Prof. Department of EC</div>
+    <div class="text-xs text-gray-500 text-center"> GCET, Greater Noida</div>
+  </div>
+
+
+
+
+
+  <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/Organizing/Anil-Kumar-Sethi.jpg" alt="Dr. A.K.Sethi"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Dr.A.K. Sethi</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Professor, Department of EC</div>
+    <div class="text-xs text-gray-500 text-center">GCET,Greater Noida</div>
+  </div>
+</div>                
+                
+ <h5 class="flex items-center gap-3 text-2xl md:text-4xl font-extrabold bg-gradient-to-r from-[#AD2621] via-red-600 to-pink-500 bg-clip-text text-transparent mt-10 mb-6 pb-2 border-b-4 border-red-300 shadow-sm">
+         Student Organizing Team
+      </h5>                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 mt-12">
+  <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/advisory/ujjwal.jpeg" alt=" Mr. Ujjawal Singh"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1"> Mr. Ujjawal Singh</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Student of ECE (Final Year)</div>
+    <div class="text-xs text-gray-500 text-center"> GCET, Greater Noida</div>
+  </div>
+  <div class="relative bg-gradient-to-br from-red-50 via-white to-red-100 rounded-2xl shadow-lg flex flex-col items-center p-6 border-t-4 border-red-500 hover:scale-105 hover:shadow-2xl transition-all duration-300">
+    <div class="relative -mt-12 mb-3">
+      <img src="assets/committee/advisory/siddhant.png" alt="Mr. Siddhant"
+        class="w-32 h-32 rounded-full object-cover border-4 border-white shadow-lg ring-4 ring-red-200">
+    </div>
+    <div class="font-extrabold text-lg text-red-800 text-center mb-1">Mr. Siddhant</div>
+    <div class="text-sm text-gray-700 text-center font-medium mb-1">Student of ECE (Pre-Final Year)</div>
+    <div class="text-xs text-gray-500 text-center">GCET,Greater Noida</div>
+  </div>
+
+
+</div>   
+</div>
+                    
+                </div>
+            </div>
+             
+            
+        </section>
+
+      
+    </main>
+      <!-- Roles & Responsibility Table (insert just below Student Organizing Team) -->
+  <section class="max-w-6xl mx-auto px-4 py-12 mt-14">
+    <div class="text-center mb-6">
+      <h2 class="text-2xl md:text-5xl font-bold text-red-900">Roles and responsibilities</h2>
+      <p class="text-md text-red-700 mt-2">The roles and responsibilities of I3CSET-2026 (28-29, NOV.,2025) are as follows:</p>
+    </div>
+
+    <div class="overflow-x-auto">
+      <table class="min-w-full bg-white rounded-lg shadow-md overflow-hidden border border-red-100 ">
+        <thead class="bg-red-700">
+          <tr>
+            <th class="p-3 text-left text-md font-medium text-white">S. No.</th>
+            <th class="p-3 text-left text-md font-medium text-white">Committee</th>
+            <th class="p-3 text-left text-md font-medium text-white">Role / Responsibility</th>
+            <th class="p-3 text-left text-md font-medium text-white">Members</th>
+          </tr>
+        </thead>
+
+        <tbody class="text-gray-800">
+          <tr class="even:bg-red-50 hover:bg-red-100 transition-shadow">
+            <td class="p-3 align-top font-semibold">1</td>
+            <td class="p-3 align-top font-semibold">Technical Program Committee</td>
+            <td class="p-3 align-top">Reviews papers, ensures academic quality</td>
+            <td class="p-3 align-top">Dr. Jaspreet Kuar<br>Dr. Monika Bhatnagar<br>Dr. Richa</td>
+          </tr>
+
+          <tr class="even:bg-red-50 hover:bg-red-100 transition-shadow">
+            <td class="p-3 align-top font-semibold">2</td>
+            <td class="p-3 align-top font-semibold">Publication Committee</td>
+            <td class="p-3 align-top">Coordinates with publishers/journals for proceedings</td>
+            <td class="p-3 align-top">Dr. Anil Kr Sethi<br>Mr. Amanpreet Singh Saini<br>Dr. Shilpee Patil<br>Mr. Alok Kumar</td>
+          </tr>
+
+          <tr class="even:bg-red-50 hover:bg-red-100 transition-shadow">
+            <td class="p-3 align-top font-semibold">3</td>
+            <td class="p-3 align-top font-semibold">Review Committee</td>
+            <td class="p-3 align-top">Assigns reviewers and maintains quality control of papers</td>
+            <td class="p-3 align-top">Dr. Praveen Kumar<br>Dr. Maksud Alam<br>Dr. Kuldeep Singh<br>Dr. Arun Rana</td>
+          </tr>
+
+          <tr class="even:bg-red-50 hover:bg-red-100 transition-shadow">
+            <td class="p-3 align-top font-semibold">4</td>
+            <td class="p-3 align-top font-semibold">Session Chairs / Track Chairs</td>
+            <td class="p-3 align-top">Manage individual tracks and technical sessions</td>
+            <td class="p-3 align-top">Mr. Amit Gupta<br>Dr. Devraj<br>Dr. Neha Niharika<br>Dr. Ankur Utsav<br>Dr. Vivek Kumar<br>Ms. Ravinder Kaur<br>Dr. Md Sulaiman<br>Dr. R K Jaiswal</td>
+          </tr>
+
+          <tr class="even:bg-red-50 hover:bg-red-100 transition-shadow">
+            <td class="p-3 align-top font-semibold">5</td>
+            <td class="p-3 align-top font-semibold">Finance Committee</td>
+            <td class="p-3 align-top">Manages budget, and accounts</td>
+            <td class="p-3 align-top">Mr. Amanpreet Singh Saini<br>Dr. Akhilesh Panchal<br>Dr. Avinash Kaushal Awasthi</td>
+          </tr>
+
+          <tr class="even:bg-red-50 hover:bg-red-100 transition-shadow">
+            <td class="p-3 align-top font-semibold">6</td>
+            <td class="p-3 align-top font-semibold">Registration Committee</td>
+            <td class="p-3 align-top">Handles registration, fees, and certificate distribution</td>
+            <td class="p-3 align-top">Dr. Shahid Eqbal<br>Dr. Sachin Kumar<br>Dr. Amit Kumar Singh<br>Ms. Nahid Malik</td>
+          </tr>
+
+          <tr class="even:bg-red-50 hover:bg-red-100 transition-shadow">
+            <td class="p-3 align-top font-semibold">7</td>
+            <td class="p-3 align-top font-semibold">Hospitality & Accommodation</td>
+            <td class="p-3 align-top">Guest reception, lodging, travel, and food</td>
+            <td class="p-3 align-top">Ms. Sakshi Mittal<br>Mr. Deependra Sinha<br>Dr. Shahid Eqbal<br>Dr. R. K. Jaiswal</td>
+          </tr>
+
+          <tr class="even:bg-red-50 hover:bg-red-100 transition-shadow">
+            <td class="p-3 align-top font-semibold">8</td>
+            <td class="p-3 align-top font-semibold">Logistics & Infrastructure</td>
+            <td class="p-3 align-top">Venue, seating, IT setup, online platforms, transport</td>
+            <td class="p-3 align-top">Dr. Ashish Pandey<br>Dr. Akhilesh Panchal<br>Dr. Amit Kumar Singh</td>
+          </tr>
+
+          <tr class="even:bg-red-50 hover:bg-red-100 transition-shadow">
+            <td class="p-3 align-top font-semibold">9</td>
+            <td class="p-3 align-top font-semibold">Sponsorship & Exhibition</td>
+            <td class="p-3 align-top">Coordinates sponsorships and industry exhibitions</td>
+            <td class="p-3 align-top">Mr. Naresh Kumar<br>Dr. Ashish Gupta<br>Dr. Apoorva Dwivedi<br>Dr. Vivek Kumar</td>
+          </tr>
+
+          <tr class="even:bg-red-50 hover:bg-red-100 transition-shadow">
+            <td class="p-3 align-top font-semibold">10</td>
+            <td class="p-3 align-top font-semibold">Publicity & Media Committee</td>
+            <td class="p-3 align-top">Promotes event via posters, media, social platforms, and press</td>
+            <td class="p-3 align-top">Dr. Shilpi<br>Ms. Shikha Mishra<br>Dr. Pankaj Binda<br>Mr. Gavendra Singh</td>
+          </tr>
+
+          <tr class="even:bg-red-50 hover:bg-red-100 transition-shadow">
+            <td class="p-3 align-top font-semibold">11</td>
+            <td class="p-3 align-top font-semibold">Website & IT Committee</td>
+            <td class="p-3 align-top">Manages conference website, submission portal, emails, digital platforms</td>
+            <td class="p-3 align-top">Mr. Alok Kumar<br>Dr. Pankaj Binda<br>Dr. Ankita Rani<br>Dr. Raghwendra K. Singh</td>
+          </tr>
+
+          <tr class="even:bg-red-50 hover:bg-red-100 transition-shadow">
+            <td class="p-3 align-top font-semibold">12</td>
+            <td class="p-3 align-top font-semibold">Events Committee</td>
+            <td class="p-3 align-top">Organizes inaugural, valedictory, and cultural activities</td>
+            <td class="p-3 align-top">Dr. Apoorva Dwivedi<br>Ms. Deeksha Sankrit<br>Ms. Shikha Mishra<br>Dr. Shilpi</td>
+          </tr>
+
+          <tr class="even:bg-red-50 hover:bg-red-100 transition-shadow">
+            <td class="p-3 align-top font-semibold">13</td>
+            <td class="p-3 align-top font-semibold">Volunteer / Student Committee</td>
+            <td class="p-3 align-top">Student coordinators for on-ground/online assistance</td>
+            <td class="p-3 align-top">Dr. Ankur Utsav<br>Dr. Neha Niharika<br>Mr. Gavendra Singh<br>Ms. Deeksha Sankrit</td>
+          </tr>
+
+          <tr class="even:bg-red-50 hover:bg-red-100 transition-shadow">
+            <td class="p-3 align-top font-semibold">14</td>
+            <td class="p-3 align-top font-semibold">Local Arrangement Committee</td>
+            <td class="p-3 align-top">Ensures smooth arrangements during the event at the venue</td>
+            <td class="p-3 align-top">Dr. Raghwendra K Singh<br>Dr. Ankita Rani<br>Dr. Deependra Sinha</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+
+<!-- Footer -->
+   <div class="w-full h-auto px-1 bg-[#AD2621] font-montserrat text-white pt-8 pb-12">
+    <div class="flex flex-col md:flex-row justify-between px-4 md:px-[24px] gap-8 md:gap-[40px]">
+      <!-- 1. Logo and Contact -->
+      <div class="flex flex-col w-full md:w-2/4">
+        <div class="flex flex-col sm:flex-row items-center sm:items-start">
+          <img src="assets/gcet_footer.png" alt="" class="w-[140px] md:w-[310px] h-auto mt-4 md:mt-[60px] ml-0 md:ml-[24px] max-w-full">
+          
+        </div>
+        <div class="text-white mt-6 md:mt-[27px] ml-0 md:ml-[32px] font-bold text-base md:text-[24px] leading-[27px]">
+          I3CSET-2026<br>
+          GALGOTIAS COLLEGE OF <br>ENGINEERING AND TECHNOLOGY
+        </div>
+        <div class="mt-6 md:mt-[40px] ml-0 md:ml-[32px]">
+          <div class="text-base md:text-[24px] font-bold mb-2">CONTACT US</div>
+          <div class="text-sm md:text-[20px] leading-[27px]">
+          CONFERENCE CHAIR (I3CSET-2026),
+           <br/>
+           DEPARTMENT OF ELECTRONICS AND COMMUNICATION (ECE),
+
+            <br>
+            Galgotias College of Engineering and Technology,
+            Knowledge Park II, Greater-Noida, UP 201310, India
+          </div>
+          <div class="flex flex-col md:flex-row mt-6 md:mt-[40px] gap-2">
+            <div class="font-bold text-base md:text-[24px]">
+              EMAIL <span class="text-sm md:text-[20px] font-medium ml-2 md:ml-6">: i3cset2025@galgotiacollege.edu
+</span>
+            </div>
+          </div>
+          <div class="flex flex-col md:flex-row gap-2 py-y md:py-4">
+            <div class="font-bold text-base md:text-[24px]">
+              PHONE <span class="text-sm md:text-[20px] font-medium ml-2">9412414856, 9953235546, 9871224481, 9811143811
+    </span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 2. Quick Links -->
+      <div class="w-full md:w-1/3 px-0 md:px-4 pt-8 md:pt-36">
+        <div class="text-xl md:text-[30px] font-bold mb-4 mt-6 md:mt-12">QUICK LINKS</div>
+        <div class="grid grid-cols-2 gap-x-3 text-base md:text-[20px] leading-[35px] font-medium">
+          <ul class="space-y-1 mt-5">
+            <li><a href="index.html" class="hover:underline">Home</a></li>
+            <li><a href="authors.html" class="hover:underline">For Authors</a></li>
+           
+            <li><a href="committee.html" class="hover:underline">Committee</a></li>
+             <li><a href="speakers.html" class="hover:underline">Speakers</a></li>
+            <li><a href="paper-sub-guidelines.html" class="hover:underline">Paper Submission </a></li>
+           
+          </ul>
+          <ul class="space-y-1 mt-5">
+                <li><a href="registration.html" class="hover:underline">Registration</a></li>
+             <li><a href="prevconf.html" class="hover:underline">Past Conference</a></li>
+               <li><a href="https://docs.google.com/spreadsheets/d/189VMSkaFoPcZd-fj2uSBocOGQPyreAnV3f_6PiUa7Jw/edit?usp=sharing" class="hover:underline">Track Schedule</a></li>
+              <li><a href="venue.html" class="hover:underline">Venue</a></li>
+            <li><a href="contact.html" class="hover:underline">Contact Us</a></li>
+          </ul>
+        </div>
+        <div class="mt-6 md:mt-9 flex space-x-4">
+          <a href="#"><img src="assets/fb_footer.png" alt="Facebook" class="w-[28px] md:w-[38px] h-[28px] md:h-[40px]"></a>
+          <a href="#"><img src="assets/twitter_footer.png" alt="Twitter" class="w-[26px] md:w-[36px] h-[26px] md:h-[36px]"></a>
+          <a href="#"><img src="assets/linkedin_footer.png" alt="LinkedIn" class="w-[26px] md:w-[36px] h-[26px] md:h-[37px]"></a>
+        </div>
+      </div>
+      <!-- 3. Map -->
+      <div class="w-full md:w-1/3 px-0 md:px-4 pt-8 md:pt-16">
+        <div class="text-lg md:text-[28px] font-bold mb-3">CONFERENCE VENUE</div>
+        <div class="w-full h-[180px] md:h-[385px]">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3507.7439881865093!2d77.49522507574191!3d28.45713287576099!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce565f0000001%3A0x548952c90b21eae1!2sGCET!5e0!3m2!1sen!2sin!4v1749258619239!5m2!1sen!2sin"
+            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            class="rounded-lg shadow-md">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <!-- Copyright -->
+    <div class="w-full h-auto py-4 bg-[#FFF1F1] font-montserrat text-base md:text-[22px] font-medium flex items-center justify-center">
+        <span class="text-[#AD2621] text-center">© I3CSET-2026    Galgotias College of Engineering and Technology   All rights reserved</span>
+    </div>
+
+    <!-- Add this script just before </body> -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
